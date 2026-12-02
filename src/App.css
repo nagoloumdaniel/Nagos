@@ -365,3 +365,6 @@ input::selection, textarea::selection { background: var(--accent); color: var(--
   :root { --big-font-size:2.5rem; }
   .container { padding-inline:1rem; }
 }
+
+/* Texte prérendu pour les robots, remplacé par React au chargement */
+.seo-static{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

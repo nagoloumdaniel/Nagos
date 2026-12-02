@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { leaveTo } from '../lib/craft/leave';
 import usePageMeta from '../hooks/usePageMeta';
+import { notFoundMeta } from '../lib/seo/pages';
 import useMediaQuery, { DESKTOP_QUERY } from '../hooks/useMediaQuery';
 import { EditorWindow, Prompt, TermLine } from '../components/ide/Ide';
 import './NotFoundPage.css';
@@ -112,7 +113,7 @@ const Terminal = ({ pathname, navigate }) => {
         res = [out(pathname)];
         break;
       case 'whoami':
-        res = [out('Daniel NAGOLOUM TALLA · Développeur Full-Stack + IA', 'plain'), out('Alternance 24 mois dès septembre 2026')];
+        res = [out('Daniel NAGOLOUM TALLA · Développeur Full-Stack + IA', 'plain'), out('Alternance 24 mois, année scolaire 2026 / 2027')];
         break;
       case 'cd':
       case 'open': {
@@ -232,12 +233,7 @@ const NotFoundPage = () => {
   const navigate = useNavigate();
   const isDesktop = useMediaQuery(DESKTOP_QUERY);
 
-  usePageMeta({
-    title: 'Page introuvable (404) - Daniel NAGOLOUM TALLA',
-    description: "Cette page n'existe pas ou a été déplacée.",
-    path: pathname,
-    noindex: true,
-  });
+  usePageMeta(notFoundMeta(pathname));
 
   return (
     <div className="nf" ref={craftRef}>

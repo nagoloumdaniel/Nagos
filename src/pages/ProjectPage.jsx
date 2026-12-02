@@ -8,6 +8,7 @@ import { TerminalWindow } from '../components/ide/Ide';
 import Gallery from '../components/gallery/Gallery';
 import RepoActivity from '../components/github/RepoActivity';
 import usePageMeta from '../hooks/usePageMeta';
+import { projectMeta } from '../lib/seo/pages';
 import useSectionNav from '../hooks/useSectionNav';
 import '../components/work/Work.css';
 import './ProjectPage.css';
@@ -300,11 +301,7 @@ const Empty = ({ text }) => (
 const ProjectDetail = ({ project, prev, next }) => {
   const craftRef = useRef(null);
   usePageCraft(craftRef);
-  usePageMeta({
-    title: `${project.title} - Projet | Daniel NAGOLOUM TALLA`,
-    description: `${project.title} : ${project.summary}`,
-    path: `/portfolio/${project.id}`,
-  });
+  usePageMeta(projectMeta(project));
 
   // Toujours les 12 mêmes sections, dans le même ordre ; `filled` indique si elles ont du contenu
   const sections = useMemo(() => SECTIONS.map(s => ({ ...s, filled: Boolean(s.has(project)) })), [project]);

@@ -5,6 +5,7 @@ import { posts } from '../lib/contenu/blog';
 import { getSections, defaultPoints } from '../components/blog/articleSections';
 import NotFoundPage from './NotFoundPage';
 import usePageMeta from '../hooks/usePageMeta';
+import { postMeta } from '../lib/seo/pages';
 import useSectionNav from '../hooks/useSectionNav';
 import '../components/work/Work.css';
 import './ProjectPage.css';
@@ -12,11 +13,7 @@ import './ProjectPage.css';
 const PostDetail = ({ post, prev, next }) => {
   const craftRef = useRef(null);
   usePageCraft(craftRef);
-  usePageMeta({
-    title: `${post.title} | Blog - Daniel NAGOLOUM TALLA`,
-    description: post.excerpt,
-    path: `/blog/${post.id}`,
-  });
+  usePageMeta(postMeta(post));
 
   const sections = useMemo(() => getSections(post), [post]);
   const active = useSectionNav(useMemo(() => sections.map(s => s.id), [sections]));
