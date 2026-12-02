@@ -65,7 +65,7 @@ export const legalPages = {
           "Si vous écrivez via le formulaire, le site traite votre nom, votre adresse e-mail, votre message et la date d'envoi.",
           'Finalité : répondre à votre demande. Base légale : votre démarche volontaire de contact.',
           "Le message passe par EmailJS, un service d'envoi d'e-mails, puis arrive dans la boîte de l'éditeur. Le site ne garde aucune copie dans une base de données.",
-          'Les messages sont conservés le temps de traiter votre demande, puis supprimés.',
+          'Les messages sont conservés 12 mois au maximum, puis supprimés.',
         ],
       },
       {
