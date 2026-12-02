@@ -2,7 +2,7 @@
 
 Portfolio personnel de **Daniel Nagoloum Talla**, développeur Full-Stack · Data · IA.
 Diplômé d'un Bachelor Développement / Data (INGETIS Paris), en Mastère Développement Logiciel,
-disponible en **alternance de 24 mois dès septembre 2026** (3 semaines entreprise / 1 semaine formation).
+disponible en **alternance de 24 mois pour l'année scolaire 2026 / 2027** (3 semaines entreprise / 1 semaine formation).
 
 ---
 

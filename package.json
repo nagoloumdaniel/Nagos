@@ -15,7 +15,8 @@
     "dev": "vite",
     "sitemap": "node scripts/generate-sitemap.mjs",
     "prebuild": "node scripts/generate-sitemap.mjs",
-    "build": "vite build",
+    "build": "vite build && node scripts/prerender.mjs",
+    "seo-check": "node scripts/seo-check.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

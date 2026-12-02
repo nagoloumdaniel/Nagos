@@ -8,17 +8,14 @@ import Services       from '../components/services/Services';
 import Qualifications from '../components/qualifications/Qualifications';
 import Contact        from '../components/contact/Contact';
 import usePageMeta    from '../hooks/usePageMeta';
+import { homeMeta }   from '../lib/seo/pages';
 import useHomeCraft, { goToSection } from '../lib/craft/useHomeCraft';
 
 const HomePage = () => {
   const { hash } = useLocation();
   useHomeCraft();
 
-  usePageMeta({
-    title: 'Daniel NAGOLOUM TALLA - Développeur Full-Stack + IA | Portfolio',
-    description: "Développeur Full-Stack + IA, diplômé d'un Bachelor Développement Logiciel (INGETIS Paris) et intégrant un Mastère Développement Logiciel. React, Next.js, NestJS, PostgreSQL. Recherche d'alternance de 24 mois dès septembre 2026 en Île-de-France.",
-    path: '/',
-  });
+  usePageMeta(homeMeta);
 
   useEffect(() => {
     if (hash) goToSection(hash.slice(1));

@@ -131,8 +131,8 @@ const About = () => {
             (INGETIS Paris)</strong> et intégrant un <strong>Mastère Développement Logiciel</strong>.
             Je conçois des applications web complètes, de l'interface au back-end, en passant par la
             gestion des données. Ayant fait mes preuves lors d'un <strong>stage front-end chez DATALIA</strong> et
-            sur des projets SaaS collaboratifs, je recherche une alternance pour la rentrée de
-            septembre 2026 afin de poursuivre mon évolution technique.
+            sur des projets SaaS collaboratifs, je recherche une alternance pour l'année scolaire
+            2026 / 2027 afin de poursuivre mon évolution technique.
           </p>
 
           {cv && <a href={cv.url} download={cv.fileName} className="button button--flex">
