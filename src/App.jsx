@@ -13,6 +13,8 @@ const BlogPage      = lazy(() => import('./pages/BlogPage'));
 const BlogPostPage  = lazy(() => import('./pages/BlogPostPage'));
 const ProjectPage   = lazy(() => import('./pages/ProjectPage'));
 const NotFoundPage  = lazy(() => import('./pages/NotFoundPage'));
+const MentionsLegalesPage = lazy(() => import('./pages/LegalPage').then(m => ({ default: m.MentionsLegalesPage })));
+const ConfidentialitePage = lazy(() => import('./pages/LegalPage').then(m => ({ default: m.ConfidentialitePage })));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -44,6 +46,8 @@ function App() {
             <Route path="/portfolio/:id" element={<ProjectPage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:id" element={<BlogPostPage />} />
+            <Route path="/mentions-legales" element={<MentionsLegalesPage />} />
+            <Route path="/confidentialite" element={<ConfidentialitePage />} />
             {/* Ancienne page : redirige vers la section Contact de l'accueil */}
             <Route path="/contact"   element={<Navigate to="/#contact" replace />} />
             <Route path="*"          element={<NotFoundPage />} />

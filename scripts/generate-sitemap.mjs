@@ -26,7 +26,7 @@ const folders = (base) => {
     : [];
 };
 
-const urls = [{ path: '/', freq: 'weekly', prio: '1.0' }, { path: '/portfolio', freq: 'monthly', prio: '0.9' }, { path: '/blog', freq: 'monthly', prio: '0.7' }];
+const urls = [{ path: '/', freq: 'weekly', prio: '1.0' }, { path: '/portfolio', freq: 'monthly', prio: '0.9' }, { path: '/blog', freq: 'monthly', prio: '0.7' }, { path: '/mentions-legales', freq: 'yearly', prio: '0.3' }, { path: '/confidentialite', freq: 'yearly', prio: '0.3' }];
 for (const slug of folders('projets')) {
   const dir = join(root, 'content/projets', slug);
   if (flag(join(dir, '01-apercu/statut.txt')) === 'brouillon') continue;

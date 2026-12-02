@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './Footer.css';
 
 const socials = [
@@ -20,6 +21,10 @@ const Footer = () => (
           </a>
         ))}
       </div>
+      <nav className="footer__legal" aria-label="Informations légales">
+        <Link to="/mentions-legales">Mentions légales</Link>
+        <Link to="/confidentialite">Confidentialité</Link>
+      </nav>
       <span className="footer__copy">© <span>{new Date().getFullYear()}</span> Daniel NAGOLOUM TALLA · Tous droits réservés</span>
     </div>
 
