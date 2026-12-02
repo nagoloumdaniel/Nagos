@@ -12,7 +12,7 @@ const clip = (t, max = 160) => {
 
 export const homeMeta = {
   title: 'Daniel NAGOLOUM TALLA - Développeur Full-Stack + IA | Portfolio',
-  description: "Développeur Full-Stack + IA (Bachelor INGETIS Paris, Mastère 2026 / 2027). React, Next.js, NestJS, PostgreSQL. Alternance de 24 mois pour l'année scolaire 2026 / 2027, Île-de-France.",
+  description: "Développeur Full-Stack + IA, Bachelor INGETIS. React, Next.js, NestJS, PostgreSQL. Alternance de 24 mois, année scolaire 2026 / 2027, Île-de-France.",
   path: '/',
 };
 
@@ -46,7 +46,7 @@ export const blogMeta = () => ({
 });
 
 export const postMeta = (post) => ({
-  title: post.title.length > 45 ? post.title : `${post.title} | Daniel NAGOLOUM TALLA`,
+  title: post.title.length > 45 ? clip(post.title, 62) : `${post.title} | Daniel NAGOLOUM TALLA`,
   description: clip(post.excerpt),
   path: `/blog/${post.id}`,
   type: 'article',
