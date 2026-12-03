@@ -1,6 +1,7 @@
 /* Meta et JSON-LD de chaque page, en un seul endroit : utilisés au rendu (usePageMeta) et au prérendu. */
 import { projectsData } from '../contenu/projets';
 import { posts } from '../contenu/blog';
+import { legalPages } from '../contenu/legal';
 import { breadcrumb, collection, project, blogPosting, blogIndex, graph } from './jsonld';
 
 /* Coupe à 160 caractères max, au dernier mot entier. */
@@ -59,3 +60,13 @@ export const notFoundMeta = (path) => ({
   path,
   noindex: true,
 });
+
+export const legalMeta = (id) => {
+  const p = legalPages[id];
+  return {
+    title: p.metaTitle,
+    description: p.description,
+    path: p.path,
+    jsonLd: graph([breadcrumb([['Accueil', '/'], [p.title, p.path]])]),
+  };
+};

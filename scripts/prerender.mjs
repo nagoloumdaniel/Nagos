@@ -21,6 +21,7 @@ try {
   const seo = await server.ssrLoadModule('/src/lib/seo/pages.js');
   const { projectsData } = await server.ssrLoadModule('/src/lib/contenu/projets.js');
   const { posts } = await server.ssrLoadModule('/src/lib/contenu/blog.js');
+  const { legalPages } = await server.ssrLoadModule('/src/lib/contenu/legal.js');
 
   const template = await readFile(join(dist, 'index.html'), 'utf8');
 
@@ -67,6 +68,8 @@ try {
 
   const postBody = (post) => `<h1>${esc(post.title)}</h1><p>${esc(post.excerpt)}</p>${post.paragraphs.map(t => `<p>${esc(t.replace(/\*\*/g, ''))}</p>`).join('')}`;
 
+  const legalBody = (p) => `<h1>${esc(p.title)}</h1>${p.sections.map(s => `<h2>${esc(s.title)}</h2>${s.paras.map(t => `<p>${esc(t)}</p>`).join('')}`).join('')}`;
+
   const notFoundBody = () => '<h1>Erreur 404 : page introuvable</h1><p>Cette page n\'existe pas ou a été déplacée.</p>';
 
   /* ─── Assemblage du HTML d'une route ─── */
@@ -105,6 +108,7 @@ try {
     ['blog/index.html', seo.blogMeta(), blogBody()],
     ...projectsData.map(p => [`portfolio/${p.id}/index.html`, seo.projectMeta(p), projectBody(p)]),
     ...posts.map(p => [`blog/${p.id}/index.html`, seo.postMeta(p), postBody(p)]),
+    ...Object.entries(legalPages).map(([id, p]) => [`${p.path.slice(1)}/index.html`, seo.legalMeta(id), legalBody(p)]),
     ['404.html', seo.notFoundMeta('/404'), notFoundBody()],
   ];
   for (const [file, meta, body] of pages) await write(file, render(meta, body));
