@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV Daniel NAGOLOUM TALLA</title>
+<style>
+  @page { size: A4; margin: 9mm 12mm; }
+  * { box-sizing: border-box; }
+  body { font: 8.6pt/1.32 Arial, Helvetica, sans-serif; color: #1a1d24; margin: 0; }
+  a { color: #2a6fc9; text-decoration: none; }
+  h1 { font-size: 22pt; line-height: 1.1; margin: 0 0 3px; color: #14305c; }
+  .role { font-size: 11.5pt; font-weight: 700; color: #2a6fc9; margin: 0; }
+  .meta { color: #6b7280; font-size: 8.5pt; margin: 3px 0 0; }
+  .links { font-size: 8.5pt; margin: 1px 0 0; }
+  h2 { font-size: 9.6pt; letter-spacing: .02em; text-transform: uppercase; color: #14305c; border-bottom: 1px solid #1a1d24; padding-bottom: 1px; margin: 7px 0 3px; }
+  p { margin: 0 0 2px; }
+  .row { margin: 0 0 1px; }
+  b.k { color: #14305c; }
+  .proj { margin: 0 0 5px; }
+  .proj .t { font-weight: 700; color: #14305c; }
+  .proj .n { font-style: italic; color: #6b7280; font-weight: 400; }
+  .stack { font-style: italic; color: #6b7280; font-size: 8.4pt; }
+  .proj ul { margin: 1px 0 0; padding-left: 14px; }
+  .proj li { margin: 0 0 1px; }
+  .job { margin: 0 0 2px; }
+  .job .t { font-weight: 700; color: #14305c; }
+  .job .d { font-style: italic; color: #6b7280; }
+  ul.b { margin: 1px 0 3px; padding-left: 14px; }
+  ul.b li { margin: 0; }
+</style>
+</head>
+<body>
+<h1>Daniel Parfait NAGOLOUM TALLA</h1>
+<p class="role">Développeur Full-Stack (NestJS, Next.js, Flutter) + IA</p>
+<p class="role">Alternance 24 mois · Mastère Développement Logiciel</p>
+<p class="meta">Noisy-le-Grand, Île-de-France · 06 25 83 90 07 · 3 semaines en entreprise et 1 semaine en formation</p>
+<p class="links"><a href="mailto:nagoloumtalladanielparfait@gmail.com">nagoloumtalladanielparfait@gmail.com</a> · Portfolio : <a href="https://nagoloum.dev">https://nagoloum.dev</a> · <a href="https://www.linkedin.com/in/nagoloum">https://www.linkedin.com/in/nagoloum</a> · <a href="https://github.com/nagoloumdaniel">https://github.com/nagoloumdaniel</a></p>
+
+<h2>Profil professionnel</h2>
+<p>Développeur Full-Stack diplômé d'un Bachelor Développement Logiciel (INGETIS Paris), je poursuis en Mastère Développement Logiciel. Je livre seul des produits complets : base de données, API, web, mobile, paiement et déploiement. Ma méthode : je protège l'argent et les droits d'accès à la source (base de données, webhook signé, serveur), jamais seulement dans l'interface. J'utilise l'IA au quotidien pour tester, relire et auditer mon propre code. Stage front-end chez DATALIA, certification Anthropic Claude Code in Action. Je cherche une alternance de 24 mois sur des produits réels.</p>
+
+<h2>Projets sélectionnés</h2>
+<div class="proj">
+  <div><span class="t">Allibuy · Marketplace multi-vendeurs, API, web et 4 applications mobiles</span> <span class="n">(dépôt privé · projet personnel, en solo)</span></div>
+  <div class="stack">Next.js · React · Expo · NestJS · Prisma · PostgreSQL · Redis / BullMQ · Meilisearch · Docker · Turborepo</div>
+  <ul>
+    <li><b class="k">Problème :</b> servir acheteurs, vendeurs et livreurs de plusieurs pays avec une seule base de code, sur un marché africain mobile-first.</li>
+    <li><b class="k">Décisions :</b> un monorepo avec types et schémas Zod partagés entre web, mobile et API ; droits d'accès appliqués aussi en base (RBAC, row-level security PostgreSQL) ; montants en entiers BigInt, jamais en Float.</li>
+    <li><b class="k">Résultat :</b> 118 modèles Prisma, 505 endpoints, 874 tests backend. Un audit de mon code a trouvé des simulateurs de paiement actifs en production : le démarrage échoue désormais au lieu de simuler.</li>
+  </ul>
+</div>
+<div class="proj">
+  <div><span class="t">Zolya · Marketplace mobile de seconde main au Cameroun</span> <span class="n">(dépôt privé · projet personnel, en solo · en préparation pour les stores)</span></div>
+  <div class="stack">Flutter · Dart · BLoC · NestJS · Prisma · PostgreSQL · Next.js (admin) · Mobile Money</div>
+  <ul>
+    <li><b class="k">Problème :</b> payer d'avance par Mobile Money expose l'acheteur à ne rien recevoir, et le vendeur à ne pas être payé.</li>
+    <li><b class="k">Décisions :</b> paiement bloqué en séquestre et libéré à la réception, confirmée par un code haché côté serveur ; soldes tenus dans un grand livre à double entrée, en écritures immuables.</li>
+    <li><b class="k">Résultat :</b> 2 applications Flutter et une administration web, 52 modèles Prisma, environ 143 endpoints REST, 480 tests.</li>
+  </ul>
+</div>
+<div class="proj">
+  <div><span class="t">Clairivo · Boutique de ressources numériques, en ligne</span> <span class="n">(projet personnel, en solo · <a href="https://www.clairivo.org/">clairivo.org</a>)</span></div>
+  <div class="stack">Next.js · TypeScript · PostgreSQL · Drizzle ORM · Stripe · Better Auth · Resend</div>
+  <ul>
+    <li><b class="k">Problème :</b> vendre à 3 € demande la même rigueur qu'à 300 € : encaisser sans erreur, livrer le bon fichier, émettre des factures valides.</li>
+    <li><b class="k">Décisions :</b> webhook Stripe signé et idempotent comme seule source de vérité du paiement ; fichiers privés livrés par liens signés de 5 minutes ; trigger SQL qui interdit toute modification des factures.</li>
+    <li><b class="k">Résultat :</b> 30 tables, 16 migrations, 554 tests unitaires, double authentification (TOTP).</li>
+  </ul>
+</div>
+<p style="color:#6b7280">Autres projets (CampaignMailer, Cyna, MailFind, Sarielle Fashion, BuildIt...) : <a href="https://nagoloum.dev/portfolio">https://nagoloum.dev/portfolio</a></p>
+
+<h2>Compétences</h2>
+<div class="row"><b class="k">Langages :</b> JavaScript / TypeScript, PHP, Python, SQL, Java, Dart, C#</div>
+<div class="row"><b class="k">Front-End et mobile :</b> React.js, Next.js, Vue.js, Angular.js, Tailwind CSS, React Native / Expo, Flutter, Figma (maquettes)</div>
+<div class="row"><b class="k">Back-End :</b> Node.js (NestJS, Express, Fastify), API REST, Swagger, Flask / FastAPI, Spring Boot (bases), PHP</div>
+<div class="row"><b class="k">Bases de données :</b> PostgreSQL, MySQL / MariaDB, MongoDB, Redis, NeonDB, Supabase, Prisma, Drizzle ORM</div>
+<div class="row"><b class="k">DevOps et outils :</b> Git / GitHub, Docker, Vercel, Linux, Postman, Render</div>
+<div class="row"><b class="k">Data et IA :</b> Python (pandas, Streamlit), scoring algorithmique, API de modèles (Claude, Gemini, GPT), Claude Code</div>
+<div class="row"><b class="k">Méthodes et principes :</b> SOLID, Clean Code / Clean Architecture, transactions ACID, Agile / Scrum, revues de code (Git), Jira / Notion</div>
+
+<h2>Expérience professionnelle</h2>
+<div class="job"><span class="t">Stagiaire Développeur Front-End · DATALIA</span> <span class="d">avril – juin 2026 (3 mois)</span></div>
+<ul class="b">
+  <li>Développement et intégration d'interfaces web responsives pour la plateforme immobilière KILICASA : composants réutilisables, amélioration de l'expérience utilisateur.</li>
+  <li>Intégration d'API, correction d'anomalies d'affichage, collaboration avec l'équipe technique via Git.</li>
+</ul>
+<div class="job"><span class="t">Software Engineer Intern · Tynoc Tech</span> <span class="d">18 septembre – 18 octobre 2026 (1 mois)</span></div>
+<div class="job"><span class="t">Design graphique et motion · BRITECH</span> <span class="d">2022 – 2025</span></div>
+
+<h2>Certifications</h2>
+<div class="row"><b class="k">Claude Code in Action</b> · Anthropic, certificat de réussite · <a href="https://verify.skilljar.com/c/gbnsgq8fsask">vérifier</a></div>
+<div class="row"><b class="k">Software Engineer Intern</b> · Tynoc Tech, certificat de réussite (18 sept. – 18 oct. 2026) · <a href="https://app.tynoc.com/verify/tynck4qasaxey6bg">vérifier</a></div>
+
+<h2>Formation</h2>
+<div class="row"><b class="k">Bachelor Développement Logiciel</b> · INGETIS, Paris · 2025 / 2026 · diplôme obtenu</div>
+<div class="row"><b class="k">Mastère Développement Logiciel</b> · INGETIS, Paris · rentrée 2026 / 2027 · alternance 24 mois</div>
+<div class="row"><b class="k">Langues</b> · Français : langue maternelle · Anglais : intermédiaire (B1)</div>
+</body>
+</html>
