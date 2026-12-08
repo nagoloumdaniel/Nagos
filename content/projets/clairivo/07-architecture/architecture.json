@@ -17,7 +17,7 @@
   {
     "icone": "uil-lock",
     "libelle": "Stockage privé",
-    "texte": "Compartiment privé Supabase Storage pour les fichiers payants. Aucun lien public, tout passe par un contrôle des droits."
+    "texte": "Compartiment privé Supabase Storage pour les fichiers payants. Cloudflare R2 héberge l'audio et les pochettes. Aucun lien public, tout passe par un contrôle des droits."
   },
   {
     "icone": "uil-bolt",

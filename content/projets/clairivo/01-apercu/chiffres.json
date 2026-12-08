@@ -1,18 +1,18 @@
 [
   {
-    "valeur": "30",
+    "valeur": "33",
     "libelle": "tables PostgreSQL"
   },
   {
-    "valeur": "18",
+    "valeur": "23",
     "libelle": "routes API"
   },
   {
-    "valeur": "16",
+    "valeur": "18",
     "libelle": "migrations SQL"
   },
   {
-    "valeur": "554",
+    "valeur": "668",
     "libelle": "tests unitaires"
   }
 ]
