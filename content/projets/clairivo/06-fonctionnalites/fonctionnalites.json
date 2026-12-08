@@ -5,6 +5,16 @@
     "texte": "Guides, modèles, mini-cours et packs, avec recherche en temps réel, filtres par univers, format et prix, favoris et fiches détaillées."
   },
   {
+    "icone": "uil-headphones",
+    "titre": "Version audio et podcasts",
+    "texte": "Une ressource peut avoir une version fichier et une version audio. L'acheteur choisit, et le lecteur de la bibliothèque lit les épisodes sans exposer le fichier."
+  },
+  {
+    "icone": "uil-image-upload",
+    "titre": "Pochettes personnalisées",
+    "texte": "L'administration remplace la pochette dessinée par une image envoyée depuis l'appareil, recadrée, et peut la changer ou la retirer."
+  },
+  {
     "icone": "uil-credit-card",
     "titre": "Paiement par carte",
     "texte": "Stripe avec cartes, Apple Pay et Google Pay. Prix et total toujours recalculés côté serveur."

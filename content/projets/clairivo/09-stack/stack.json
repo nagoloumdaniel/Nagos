@@ -14,7 +14,8 @@
     "elements": [
       "PostgreSQL",
       "Drizzle ORM",
-      "Supabase (base et stockage privé)"
+      "Supabase (base et stockage privé)",
+      "Cloudflare R2 (audio et pochettes)"
     ]
   },
   {
