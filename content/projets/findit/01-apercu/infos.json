@@ -4,7 +4,7 @@
   "etiquette": "Web · en cours de développement",
   "resume": "Agent autonome qui découvre, collecte, déduplique et publie des offres d'emploi partout en France, avec un espace candidat (CV, matching, lettres).",
   "role": "Projet personnel de bout en bout : produit, agent, API, web et déploiement. Développé en solo, avec l'assistance de Claude.",
-  "ordre": 3,
+  "ordre": 8,
   "monogramme": "FI",
   "pays": "France entière",
   "langues": [
