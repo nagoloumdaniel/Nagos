@@ -12,7 +12,7 @@
     "libelle": "migrations SQL"
   },
   {
-    "valeur": "668",
-    "libelle": "tests unitaires"
+    "valeur": "701",
+    "libelle": "tests automatisés"
   }
 ]
