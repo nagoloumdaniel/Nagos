@@ -1,0 +1,14 @@
+{
+  "titre": "Clairivo : dix fiches en erreur 500 que personne ne voyait",
+  "categorie": "Retour d'expérience",
+  "date": "Décembre 2026",
+  "dureeLecture": "5 min",
+  "resume": "Google signale des fiches produit en erreur 500 alors que le site semble sain. Trois causes, trois corrections, et une adresse de contact qui ne coûte pas un domaine de plus.",
+  "tags": [
+    "Next.js",
+    "Search Console",
+    "Sécurité",
+    "Resend"
+  ],
+  "icone": "uil-shop"
+}
