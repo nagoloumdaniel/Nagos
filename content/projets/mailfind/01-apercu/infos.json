@@ -4,7 +4,7 @@
   "etiquette": "Web · bêta fermée",
   "resume": "Transforme une liste d'entreprises (CSV) en adresses e-mail professionnelles classées, avec la source, le statut de vérification et le score de chaque adresse.",
   "role": "Projet personnel de bout en bout, conçu en complément de Campaign Mailer. Développé avec l'assistance de Claude.",
-  "ordre": 6,
+  "ordre": 9,
   "monogramme": "MF",
   "pays": "France d’abord (SIREN, API Recherche d’entreprises)",
   "langues": [

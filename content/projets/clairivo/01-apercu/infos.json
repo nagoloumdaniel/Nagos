@@ -2,6 +2,7 @@
   "titre": "Clairivo",
   "categorie": "Web",
   "etiquette": "Next.js · Stripe · dépôt privé",
+  "ordre": 2,
   "resume": "Boutique française de ressources numériques (guides, modèles, mini-cours, packs) en version fichier ou audio, à partir de 2,99 €, avec paiement par carte, accès immédiat, factures PDF et espace client.",
   "role": "Projet personnel de bout en bout : produit, design, base de données, paiement, facturation, administration et déploiement. Développé en solo, avec l'assistance de Claude.",
   "monogramme": "C",
