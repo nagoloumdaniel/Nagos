@@ -1,0 +1,15 @@
+Clairivo est ma boutique de ressources numériques : guides, modèles et mini-cours, en version fichier ou audio, à partir de 2,99 €. Le site est en ligne et le paiement fonctionne. Pourtant, la Search Console a signalé dix pages produit en erreur 500. Sur mon écran, tout s'affichait.
+
+**Une erreur invisible pour moi.** Les fiches déjà construites au déploiement répondaient bien. Toute fiche absente de cette liste échouait. Un test fait à la main sur les pages que je connaissais ne montrait rien. Google, lui, visitait toutes les adresses du plan du site.
+
+**Cause 1 : deux règles qui se contredisent.** La politique de sécurité du site impose un jeton unique par requête. Pour le lire, la mise en page racine lit les en-têtes de la requête, ce qui force un rendu à la demande sur toutes les pages. Mes fiches, elles, demandaient encore un rendu préconstruit avec renouvellement automatique. Next.js refuse cette combinaison avec une erreur 500. J'ai retiré les options de préconstruction : les fiches sont rendues à la demande, et les lectures en base restent mises en cache cinq minutes.
+
+**Cause 2 : une page inconnue qui répondait 200.** Une adresse de fiche qui n'existe pas affichait bien une page « introuvable », mais avec le statut 200. Le fichier de chargement du catalogue entourait aussi les fiches : la réponse partait en flux avant que le serveur sache que la fiche manquait. Pour un moteur de recherche, c'est une vraie page. J'ai isolé la liste et son squelette dans un groupe de routes. Une fiche inconnue répond maintenant 404.
+
+**Cause 3 : une requête qui ne finit jamais.** Sur l'accueil, vingt-six requêtes sont restées ouvertes jusqu'au délai maximal de 300 secondes de l'hébergeur. Une lecture bloquée dans le pooler de la base n'échoue pas d'elle-même. Chaque lecture a maintenant un délai de 8 secondes, puis une seconde tentative. Je n'ai pas prouvé la cause racine côté pooler : c'est une mesure de protection. Si le problème revient, c'est là que je creuserai.
+
+**Ce que j'ai appris sur les tests.** Ma suite de tests passait, mais elle cherchait les pages à un endroit précis. Quand j'ai déplacé la liste du catalogue dans un groupe de routes, un test d'indexation a échoué. Il m'a rappelé que les tests décrivent aussi la structure du projet, pas seulement le comportement.
+
+**Une adresse de contact sans boîte mail.** J'avais besoin d'une adresse professionnelle sans payer un second domaine. Resend reçoit le courrier sur un sous-domaine, puis appelle une route du site qui vérifie la signature du message et le renvoie vers ma boîte personnelle. L'objet porte un préfixe pour filtrer, et la réponse part vers l'expéditeur d'origine. Le courrier envoyé depuis le domaine du site n'est jamais relayé, pour éviter une boucle. Ma boîte personnelle n'apparaît ni dans le code ni dans le DNS.
+
+**Les limites.** Le catalogue en production est encore vide : le site est prêt à vendre, mais je n'ai pas fini d'écrire les premiers produits. Répondre depuis Gmail montre ma vraie adresse tant que je n'ai pas configuré l'envoi par le serveur de Resend. Et le plan gratuit de Resend n'accepte qu'un domaine.
