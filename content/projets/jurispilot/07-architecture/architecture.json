@@ -1,0 +1,37 @@
+[
+  {
+    "icone": "uil-window",
+    "libelle": "Application web",
+    "texte": "Next.js avec React et TypeScript. Rendu serveur, actions serveur et pages privées en noindex."
+  },
+  {
+    "icone": "uil-server-network",
+    "libelle": "API et tâches",
+    "texte": "Routes d'API, tâches en arrière-plan pour l'extraction et l'analyse, et deux tâches planifiées: veille et purge."
+  },
+  {
+    "icone": "uil-database",
+    "libelle": "Base de données",
+    "texte": "PostgreSQL sur Neon en production, PGlite en local. Drizzle pour le schéma et les migrations, isolation par cabinet avec Row Level Security."
+  },
+  {
+    "icone": "uil-brain",
+    "libelle": "Fournisseur d'IA",
+    "texte": "Un fournisseur fixe par cabinet, branché par une interface commune. Modèle hébergé en Europe, fournisseur factice pour les tests."
+  },
+  {
+    "icone": "uil-cloud-lock",
+    "libelle": "Stockage des pièces",
+    "texte": "Vercel Blob privé, fichiers chiffrés par l'application avant l'envoi."
+  },
+  {
+    "icone": "uil-envelope",
+    "libelle": "E-mails et anti-abus",
+    "texte": "Resend pour les e-mails, Cloudflare Turnstile et limitation de débit sur les formulaires sensibles."
+  },
+  {
+    "icone": "uil-chart-line",
+    "libelle": "Suivi et alertes",
+    "texte": "Sentry avec masquage des données, alertes d'erreur vers Telegram, sonde de disponibilité, Speed Insights."
+  }
+]

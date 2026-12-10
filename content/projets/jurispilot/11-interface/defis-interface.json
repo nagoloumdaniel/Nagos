@@ -1,0 +1,37 @@
+[
+  {
+    "icone": "uil-layers",
+    "titre": "Style verre lisible",
+    "texte": "Fond translucide et flou avec une seule classe partagée. Repli opaque sans backdrop-filter ou avec transparence réduite, contraste vérifié."
+  },
+  {
+    "icone": "uil-keyboard",
+    "titre": "Focus sans bordure",
+    "texte": "Le focus clavier se voit par un voile de teinte, pas par un contour. Le compromis avec les critères d'accessibilité est signalé."
+  },
+  {
+    "icone": "uil-moon",
+    "titre": "Thème sans flash",
+    "texte": "Le choix clair, sombre ou système est lu côté serveur par un cookie. Aucun clignotement au chargement, bascule à chaud."
+  },
+  {
+    "icone": "uil-mobile-android",
+    "titre": "Pages d'authentification sans défilement",
+    "texte": "Connexion et inscription tiennent dans l'écran dès 360 par 640 pixels. Des tests Playwright le vérifient."
+  },
+  {
+    "icone": "uil-bolt",
+    "titre": "Icônes animées",
+    "texte": "Chaque icône a une animation propre au survol et au focus, réglée une fois dans un fichier, avec respect de la réduction des animations."
+  },
+  {
+    "icone": "uil-globe",
+    "titre": "Interface bilingue",
+    "texte": "Dictionnaires français et anglais pour tous les écrans privés et d'authentification."
+  },
+  {
+    "icone": "uil-puzzle-piece",
+    "titre": "Composants partagés",
+    "texte": "Tout élément répété vit dans un composant commun: carte, menu, boîte de dialogue, composer, message."
+  }
+]

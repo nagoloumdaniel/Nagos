@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Empêcher les citations inventées",
+    "texte": "Le modèle doit citer un passage mot pour mot. Le serveur compare chaque citation à l'extrait désigné et rejette l'élément si elle n'y figure pas. Une date que le passage ne contient pas est retirée."
+  },
+  {
+    "titre": "Isoler les cabinets",
+    "texte": "Les clés étrangères composites et la sécurité par ligne sont appliquées sous un rôle de base sans privilège. Chaque requête tourne dans une transaction avec réglages locaux, compatible avec le pooler de connexions."
+  },
+  {
+    "titre": "Garder un journal infalsifiable",
+    "texte": "Le rôle applicatif n'a pas le droit de modifier ni de supprimer les lignes d'audit. Seul l'ajout est permis."
+  },
+  {
+    "titre": "Protéger les pièces",
+    "texte": "Les fichiers sont chiffrés par l'application (AES-256-GCM) avant d'aller dans un stockage privé. Le stockage n'a pas de restauration à un instant donné, ce risque est documenté."
+  },
+  {
+    "titre": "Migrer sans casse",
+    "texte": "Un piège de l'outil de migration ignore sans erreur une migration plus ancienne que la dernière appliquée. Les migrations sont contrôlées par hash et testées sur une branche de la base."
+  },
+  {
+    "titre": "Alerter sans fuiter",
+    "texte": "Les alertes d'erreur vers Telegram retirent e-mails, clés, jetons et paramètres d'adresse. Elles dédoublonnent, limitent le débit et n'envoient qu'en production."
+  },
+  {
+    "titre": "Vérifier la restauration",
+    "texte": "Une restauration à un instant passé de la base a été testée sur une branche. Le nombre de tables, de clés étrangères et d'index était identique à la production."
+  }
+]

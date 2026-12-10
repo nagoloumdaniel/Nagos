@@ -1,0 +1,41 @@
+{
+  "intro": "La base compte 42 tables, définies dans un dictionnaire de données. Chaque table métier porte la clé du cabinet. Des clés étrangères composites et la sécurité par ligne empêchent un cabinet de lire les données d'un autre.",
+  "entites": [
+    {
+      "nom": "Cabinets et membres",
+      "texte": "firms, users, sessions, invitations et vérifications d'e-mail. Quatre rôles."
+    },
+    {
+      "nom": "Dossiers",
+      "texte": "matters, rattachement des membres et historique des statuts."
+    },
+    {
+      "nom": "Discussions",
+      "texte": "conversations et messages, avec contenu chiffré."
+    },
+    {
+      "nom": "Pièces",
+      "texte": "documents et extraits (document_chunks) avec état de lecture et d'analyse antivirus."
+    },
+    {
+      "nom": "Analyse",
+      "texte": "parties, faits, événements de chronologie, questions juridiques et citations rattachées à un extrait."
+    },
+    {
+      "nom": "Risques",
+      "texte": "risks et leurs citations, avec probabilité, gravité, confiance et origine IA ou manuelle."
+    },
+    {
+      "nom": "Livrables",
+      "texte": "modèles d'actes, livrables, versions et historique des statuts brouillon, en relecture, validé."
+    },
+    {
+      "nom": "Sources et veille",
+      "texte": "registre des sources, exécutions de collecte, alertes, abonnements et envois."
+    },
+    {
+      "nom": "Traçabilité",
+      "texte": "audit_events en ajout seul, appels d'IA (ai_calls), évaluations et limites de débit."
+    }
+  ]
+}

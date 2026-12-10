@@ -1,0 +1,57 @@
+[
+  {
+    "icone": "uil-balance-scale",
+    "titre": "Affirmations sourcées",
+    "texte": "Chaque élément cite un passage exact de la pièce. Sans source, l'assistant le dit."
+  },
+  {
+    "icone": "uil-comments-alt",
+    "titre": "Discussions guidées",
+    "texte": "Titre automatique, questions à choix, discussion éphémère sans écriture serveur, pièces jointes et dictée vocale."
+  },
+  {
+    "icone": "uil-folder-open",
+    "titre": "Dossiers partagés",
+    "texte": "Onglets résumé, documents, chronologie, parties, faits, questions, sources, risques et livrables. Membres rattachés, consignes et mémoire par dossier."
+  },
+  {
+    "icone": "uil-exclamation-triangle",
+    "titre": "Matrice de risques",
+    "texte": "Probabilité, gravité et confiance pour chaque risque, avec la citation qui l'appuie."
+  },
+  {
+    "icone": "uil-file-alt",
+    "titre": "Rapports et actes",
+    "texte": "Trois modèles d'actes: mise en demeure, protocole d'accord et note de transmission de pièces. Versions, statuts et export."
+  },
+  {
+    "icone": "uil-bell",
+    "titre": "Veille juridique",
+    "texte": "Alertes issues de sources officielles, abonnement par domaine, e-mails immédiats ou quotidiens, état de la collecte visible."
+  },
+  {
+    "icone": "uil-search",
+    "titre": "Recherche et sources",
+    "texte": "Catalogue de sources officielles et recherche juridique, avec lien et date de consultation."
+  },
+  {
+    "icone": "uil-users-alt",
+    "titre": "Équipe et rôles",
+    "texte": "Invitations par e-mail et quatre rôles: admin, juriste, relecteur, lecteur."
+  },
+  {
+    "icone": "uil-lock",
+    "titre": "Comptes sécurisés",
+    "texte": "Connexion par e-mail ou Google, double authentification avec QR code et codes de secours, sessions visibles."
+  },
+  {
+    "icone": "uil-clock",
+    "titre": "Journal d'audit",
+    "texte": "Historique filtrable par événement, auteur et période, en ajout seul."
+  },
+  {
+    "icone": "uil-globe",
+    "titre": "Français et anglais",
+    "texte": "Interface traduite dans les deux langues, thème clair, sombre ou du système."
+  }
+]
