@@ -58,9 +58,10 @@
 .header--on-hero {
   --title-color: #F5F5F5;
   --text-color: #D4D4D4;
-  --accent: #F5F5F5;
-  --accent-rgb: 245, 245, 245;
-  --on-accent: #080808;
+  --accent: #CCFF1A;
+  --accent-rgb: 204, 255, 26;
+  --accent-text: #CCFF1A;
+  --on-accent: #11170A;
   --glass-bg: rgba(255, 255, 255, 0.06);
   --glass-border: rgba(255, 255, 255, 0.18);
 }
@@ -241,11 +242,11 @@
   .nav__link::after { display: none; }
   .nav__link:hover {
     background: rgba(var(--accent-rgb), 0.1);
-    color: var(--accent);
+    color: var(--accent-text);
   }
   .nav__link.active-link {
     background: rgba(var(--accent-rgb), 0.14);
-    color: var(--accent);
+    color: var(--accent-text);
   }
 
   .nav__icon {

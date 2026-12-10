@@ -12,5 +12,6 @@
   ],
   "periode": "Depuis novembre 2026",
   "equipe": "Projet en solo",
-  "deploiement": "Vercel"
+  "deploiement": "Vercel",
+  "logoRecadre": true
 }

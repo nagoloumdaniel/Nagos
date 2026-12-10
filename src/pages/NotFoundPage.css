@@ -10,10 +10,10 @@
   --person-mask: url(../assets/landing-mask.png);
 
   /* Boutons du hero : toujours sur fond sombre */
-  --btn-bg: #F5F5F5;
-  --btn-fg: #080808;
-  --btn-hover-bg: #FFFFFF;
-  --btn-hover-fg: #080808;
+  --btn-bg: #CCFF1A;
+  --btn-fg: #11170A;
+  --btn-hover-bg: #E2FF73;
+  --btn-hover-fg: #11170A;
   --btn-ghost-border: rgba(255, 255, 255, 0.28);
   --btn-ghost-fg: #F5F5F5;
   --btn-ghost-hover-bg: #F5F5F5;

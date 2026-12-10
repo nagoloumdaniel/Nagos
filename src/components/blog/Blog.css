@@ -81,7 +81,7 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-.blog__card-no { color: var(--accent); }
+.blog__card-no { color: var(--accent-text); }
 .blog__card-category { color: var(--text-color); text-align: right; }
 
 .blog__card-title {
@@ -144,7 +144,7 @@
   font-weight: var(--font-semi-bold);
   color: var(--title-color);
 }
-.blog__read-btn i { color: var(--accent); transition: transform var(--t-fast); }
+.blog__read-btn i { color: var(--accent-text); transition: transform var(--t-fast); }
 .blog__card:hover .blog__read-btn i { transform: translateX(4px); }
 
 @media (prefers-reduced-motion: reduce) {

@@ -85,8 +85,8 @@
   color: var(--title-color);
   border: 1px solid var(--glass-border);
 }
-.pj-tag--wip { border-color: #2563eb; color: #2563eb; }
-body.dark-theme .pj-tag--wip { border-color: #60a5fa; color: #93c5fd; }
+.pj-tag--wip { border-color: #7DB800; color: #4D7A00; }
+body.dark-theme .pj-tag--wip { border-color: #B8EB00; color: #CCFF1A; }
 .pj-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: pj-pulse 1.8s ease-in-out infinite; }
 @keyframes pj-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
 
