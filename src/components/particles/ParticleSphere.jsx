@@ -27,7 +27,7 @@ const CONFIG = {
     clickForce : 6,
   },
   sphereColor: { dark: '#F5F5F5', light: '#171717' },
-  accentColor: '#9CDCFE',          // reflet bleu ciel : couleur des propriétés du code derrière
+  accentColor: { dark: '#CCFF1A', light: '#6FA800' }, // reflet vert citron, plus profond sur fond clair
 };
 
 /* ─── Helpers (portés depuis le source Framer) ───────────── */
@@ -139,7 +139,7 @@ const ParticleSphereScene = ({ dark }) => {
       const mat4 = new Matrix4();
       /* Couleur instance : gradient violet → mauve selon Y */
       const instColors = new Float32Array(CONFIG.particlesCount * 3);
-      const cB = new Color(CONFIG.accentColor);
+      const cB = new Color(dark ? CONFIG.accentColor.dark : CONFIG.accentColor.light);
       for (let i = 0; i < CONFIG.particlesCount; i++) {
         const t = (basePositions[i].y + sphereRadius) / (2 * sphereRadius);
         const c = baseColor.clone().lerp(cB, t);
@@ -154,7 +154,7 @@ const ParticleSphereScene = ({ dark }) => {
       const pGeo = new BufferGeometry();
       pGeo.setAttribute('position', new Float32BufferAttribute(vertices, 3));
       const colors = new Float32Array(CONFIG.particlesCount * 3);
-      const cB = new Color(CONFIG.accentColor);
+      const cB = new Color(dark ? CONFIG.accentColor.dark : CONFIG.accentColor.light);
       for (let i = 0; i < CONFIG.particlesCount; i++) {
         const t = (basePositions[i].y + sphereRadius) / (2 * sphereRadius);
         const c = baseColor.clone().lerp(cB, t);
@@ -530,8 +530,7 @@ const ParticleSphereScene = ({ dark }) => {
   );
 };
 
-/* La sphère se pose sur le terminal de code (toujours sombre) : particules claires,
-   mélange additif, quel que soit le thème du site. */
-const ParticleSphere = () => <ParticleSphereScene dark />;
+/* Particules claires en additif sur thème sombre, particules sombres sur thème clair. */
+const ParticleSphere = ({ dark = true }) => <ParticleSphereScene dark={dark} />;
 
 export default ParticleSphere;

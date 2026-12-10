@@ -3,11 +3,13 @@
 :root {
   --header-height: 3.5rem;
 
-  /* Accent neutre : noir (clair) / blanc (sombre) */
-  --accent:      #171717;
-  --accent-dark: #080808;
-  --accent-rgb:  23, 23, 23;
-  --on-accent:   #FAFAFA;
+  /* Accent vert citron. --accent sert de fond (texte --on-accent dessus),
+     --accent-text sert quand l'accent est du texte ou un filet fin sur le fond de page. */
+  --accent:      #B8EB00;
+  --accent-dark: #9CCB00;
+  --accent-rgb:  184, 235, 0;
+  --accent-text: #4D7A00;
+  --on-accent:   #11170A;
 
   /* Light theme : épuré · éditorial */
   --title-color:     #171717;
@@ -31,15 +33,15 @@
   --glass-blur:      16px;
 
   /* Buttons light */
-  --btn-bg:           #171717;
-  --btn-fg:           #FAFAFA;
-  --btn-hover-bg:     #080808;
-  --btn-hover-fg:     #FFFFFF;
+  --btn-bg:           #B8EB00;
+  --btn-fg:           #11170A;
+  --btn-hover-bg:     #9CCB00;
+  --btn-hover-fg:     #11170A;
 
-  --btn-accent-bg:       #171717;
-  --btn-accent-fg:       #FAFAFA;
-  --btn-accent-hover-bg: #080808;
-  --btn-accent-hover-fg: #FFFFFF;
+  --btn-accent-bg:       #B8EB00;
+  --btn-accent-fg:       #11170A;
+  --btn-accent-hover-bg: #9CCB00;
+  --btn-accent-hover-fg: #11170A;
 
   --btn-ghost-border:    #E5E5E5;
   --btn-ghost-fg:        #171717;
@@ -101,10 +103,11 @@
 
 /* ─── DARK THEME ─────────────────────────────────────────── */
 body.dark-theme {
-  --accent:      #F5F5F5;
-  --accent-dark: #FFFFFF;
-  --accent-rgb:  245, 245, 245;
-  --on-accent:   #080808;
+  --accent:      #CCFF1A;
+  --accent-dark: #E2FF73;
+  --accent-rgb:  204, 255, 26;
+  --accent-text: #CCFF1A;
+  --on-accent:   #11170A;
 
   --title-color:     #F5F5F5;
   --text-color:      #A3A3A3;
@@ -123,15 +126,15 @@ body.dark-theme {
   --glass-border:    rgba(255,255,255,0.14);
   --glass-blur:      20px;
 
-  --btn-bg:           #F5F5F5;
-  --btn-fg:           #080808;
-  --btn-hover-bg:     #FFFFFF;
-  --btn-hover-fg:     #080808;
+  --btn-bg:           #CCFF1A;
+  --btn-fg:           #11170A;
+  --btn-hover-bg:     #E2FF73;
+  --btn-hover-fg:     #11170A;
 
-  --btn-accent-bg:       #F5F5F5;
-  --btn-accent-fg:       #080808;
-  --btn-accent-hover-bg: #FFFFFF;
-  --btn-accent-hover-fg: #080808;
+  --btn-accent-bg:       #CCFF1A;
+  --btn-accent-fg:       #11170A;
+  --btn-accent-hover-bg: #E2FF73;
+  --btn-accent-hover-fg: #11170A;
 
   --btn-ghost-border:    rgba(255,255,255,0.14);
   --btn-ghost-fg:        #F5F5F5;
@@ -336,7 +339,7 @@ body::after {
 body.animating::after { width:3500px; height:3500px; }
 
 /* ─── DARK THEME FIXES ───────────────────────────────────── */
-body.dark-theme .active-link { color: var(--accent) !important; }
+body .active-link { color: var(--accent-text) !important; }
 
 /* ─── SELECTION & SCROLLBAR ─────────────────────────────── */
 /* Sélection de texte : encre inversée, lisible sur les deux thèmes */
@@ -368,3 +371,35 @@ input::selection, textarea::selection { background: var(--accent); color: var(--
 
 /* Texte prérendu pour les robots, remplacé par React au chargement */
 .seo-static{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ─── ACCENT VERT CITRON : repères visuels ─────────────────
+   Les valeurs viennent des variables --accent* (un seul endroit, les deux thèmes). */
+.section__subtitle { color: var(--accent-text); }
+.section__subtitle::before {
+  content: ''; display: inline-block; width: 0.5rem; height: 0.5rem;
+  margin-right: 0.6rem; background: var(--accent); vertical-align: 0.05em;
+}
+.about__ring rect { stroke: var(--accent-dark); }
+.about__box--live { border-color: var(--accent-dark); }
+.about__box--live::after {
+  background: var(--accent);
+  box-shadow: 46px 18px 0 0 var(--accent), 14px 52px 0 0 var(--accent), 72px 60px 0 -1px var(--accent);
+}
+.about__glyph { color: var(--accent-text); opacity: 0.28; }
+.about__description strong {
+  color: var(--title-color);
+  background: linear-gradient(transparent 62%, rgba(var(--accent-rgb), 0.55) 62%);
+}
+
+/* Accent sur les pages secondaires : projet, blog, mentions légales, 404, pied de page */
+.pj-nav__no, .pj-section__no, .pj-step__no, .pj-challenge__no { color: var(--accent-text); }
+.pj-nav__link:hover { border-left-color: var(--accent); }
+.pj-crumbs a:hover, .legal__crumbs a:hover, .footer__legal a:hover {
+  text-decoration-color: var(--accent-dark);
+  text-decoration-thickness: 2px;
+}
+.legal__section { border-left: 3px solid var(--accent); }
+.nf-big__first, .nf-big__tail { color: var(--accent); }
+.blog__card:hover { border-color: var(--accent-dark); }
+.footer__social-link:hover, .footer__legal a:hover { color: var(--on-accent); }
+.footer__legal a:hover { color: var(--title-color); }

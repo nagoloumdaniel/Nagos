@@ -1,21 +1,22 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useState } from 'react';
 import ParticleSphere from './ParticleSphere';
-import sphereSource from './ParticleSphere.jsx?raw';
-import { EditorWindow } from '../ide/Ide';
 import './SphereStage.css';
 
-/* Le code de la sphère défile tout seul (lent, infini) dans un éditeur placé derrière ;
-   la sphère reste par-dessus, toujours interactive. L'éditeur n'est pas scrollable à la main. */
+const isDark = () => document.body.classList.contains('dark-theme');
+
+/* La sphère se pose directement sur le fond de la page et suit le thème du site */
 const SphereStage = () => {
-  const files = useMemo(() => ({
-    'ParticleSphere.jsx': { lang: 'js', lines: sphereSource.split(/\r?\n/) },
-  }), []);
+  const [dark, setDark] = useState(isDark);
+  useEffect(() => {
+    const sync = () => setDark(isDark());
+    window.addEventListener('themechange', sync);
+    return () => window.removeEventListener('themechange', sync);
+  }, []);
 
   return (
     <div className="sphere-stage">
-      <EditorWindow files={files} label="Code de la sphère" autoScroll />
       <div className="sphere-stage__sphere">
-        <ParticleSphere />
+        <ParticleSphere dark={dark} />
       </div>
     </div>
   );
