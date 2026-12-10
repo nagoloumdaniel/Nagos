@@ -1,0 +1,18 @@
+[
+  {
+    "valeur": "42",
+    "libelle": "tables PostgreSQL"
+  },
+  {
+    "valeur": "16",
+    "libelle": "migrations versionnées"
+  },
+  {
+    "valeur": "59",
+    "libelle": "fichiers de tests"
+  },
+  {
+    "valeur": "4",
+    "libelle": "rôles dans un cabinet"
+  }
+]

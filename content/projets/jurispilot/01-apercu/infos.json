@@ -1,0 +1,16 @@
+{
+  "titre": "JurisPilot",
+  "categorie": "IA",
+  "etiquette": "Next.js · PostgreSQL · IA · en cours · dépôt privé",
+  "resume": "Assistant juridique pour cabinets d'avocats. Chaque affirmation renvoie à une source vérifiable, et un juriste valide avant tout usage.",
+  "role": "Conception et développement complets, de la base de données à l'interface.",
+  "monogramme": "JP",
+  "pays": "France",
+  "langues": [
+    "Français",
+    "Anglais"
+  ],
+  "periode": "Depuis novembre 2026",
+  "equipe": "Projet en solo",
+  "deploiement": "Vercel"
+}

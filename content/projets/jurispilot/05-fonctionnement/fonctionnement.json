@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Ouvrir une discussion ou un dossier",
+    "texte": "Le juriste décrit une situation dans le champ de l'accueil, ou crée un dossier. Une discussion reçoit un titre automatique avec le sujet et la date."
+  },
+  {
+    "titre": "Répondre aux questions guidées",
+    "texte": "L'assistant pose des questions courtes à choix pour combler les manques. Le juriste peut répondre ou passer."
+  },
+  {
+    "titre": "Déposer les pièces",
+    "texte": "Les fichiers PDF, docx et texte sont lus et découpés en extraits. Les pièces sont chiffrées par l'application avant le stockage."
+  },
+  {
+    "titre": "Analyser le dossier",
+    "texte": "Une tâche en arrière-plan demande à l'IA les parties, les faits, la chronologie et les questions. Chaque élément doit citer un extrait."
+  },
+  {
+    "titre": "Contrôler les preuves",
+    "texte": "Le serveur vérifie que le passage cité existe mot pour mot dans l'extrait désigné. Un élément sans preuve est rejeté, une date non étayée est retirée."
+  },
+  {
+    "titre": "Relever les risques et rédiger",
+    "texte": "Les risques sont notés par probabilité et gravité. Des modèles produisent des rapports et des actes, en brouillon puis en relecture puis validés."
+  },
+  {
+    "titre": "Suivre la veille et l'historique",
+    "texte": "Les nouvelles publications officielles arrivent en alertes. Le journal d'audit garde la trace des actions du cabinet."
+  }
+]

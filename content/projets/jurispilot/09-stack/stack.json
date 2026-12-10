@@ -1,0 +1,56 @@
+[
+  {
+    "groupe": "Front",
+    "elements": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "groupe": "Back",
+    "elements": [
+      "Server Actions et routes d'API",
+      "Zod",
+      "argon2",
+      "otplib (double authentification)"
+    ]
+  },
+  {
+    "groupe": "Données",
+    "elements": [
+      "PostgreSQL (Neon)",
+      "PGlite",
+      "Drizzle ORM",
+      "Vercel Blob"
+    ]
+  },
+  {
+    "groupe": "IA et documents",
+    "elements": [
+      "API compatible OpenAI (Scaleway)",
+      "mammoth et unpdf (lecture)",
+      "docx et pdfkit (export)"
+    ]
+  },
+  {
+    "groupe": "Services",
+    "elements": [
+      "Resend",
+      "Cloudflare Turnstile",
+      "Sentry",
+      "Telegram (alertes)",
+      "Vercel"
+    ]
+  },
+  {
+    "groupe": "Qualité",
+    "elements": [
+      "Vitest",
+      "Playwright",
+      "ESLint",
+      "GitHub Actions"
+    ]
+  }
+]
