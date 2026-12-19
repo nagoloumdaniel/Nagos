@@ -1,17 +1,22 @@
 [
   {
     "icone": "uil-palette",
-    "titre": "Identité or et noir",
-    "texte": "Dégradés or sur fond noir, effets de verre, icônes Lucide, avec une migration vers un système de design partagé (zolya_design)."
+    "titre": "Identité sobre",
+    "texte": "Thème neutre, encre et blanc, avec l'accent de la marque réservé aux boutons d'action. Pas d'effet de verre. Les jetons de style vivent dans un système de design partagé (zolya_design)."
   },
   {
     "icone": "uil-eye",
     "titre": "Accessibilité",
-    "texte": "Correction de contraste (texte secondaire), cibles tactiles de 44 px, 31 libellés anglais codés en dur traduits."
+    "texte": "Correction de contraste du texte secondaire, cibles tactiles de 44 px, libellés anglais traduits, mode réduit des animations respecté."
+  },
+  {
+    "icone": "uil-mobile-android-alt",
+    "titre": "Pages d'entrée sans défilement",
+    "texte": "Connexion, inscription, splash et onboarding tiennent dans l'écran, de 360 x 640 jusqu'au grand écran, en clair et en sombre."
   },
   {
     "icone": "uil-shield-exclamation",
     "titre": "Interface honnête",
-    "texte": "Un faux assistant de support a été remplacé par un vrai chat, pour ne pas laisser croire à un humain."
+    "texte": "L'ancien assistant de support local est remplacé par un vrai fil de discussion avec l'équipe. Les comptes restreints voient leurs boutons grisés à l'avance, avec une explication."
   }
 ]

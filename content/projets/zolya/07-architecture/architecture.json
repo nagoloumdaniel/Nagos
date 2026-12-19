@@ -2,26 +2,36 @@
   {
     "icone": "uil-mobile-android-alt",
     "libelle": "apps/marketplace",
-    "texte": "Application Flutter acheteur / vendeur"
+    "texte": "Application Flutter acheteur et vendeur, mobile et web (getzolya.com)"
   },
   {
     "icone": "uil-truck",
     "libelle": "apps/delivery",
-    "texte": "Application Flutter livreur"
+    "texte": "Application Flutter livreur, mobile et web (livreur.getzolya.com)"
   },
   {
     "icone": "uil-desktop",
     "libelle": "apps/admin-web",
-    "texte": "Administration Next.js"
+    "texte": "Administration Next.js (admin.getzolya.com)"
   },
   {
     "icone": "uil-package",
     "libelle": "packages",
-    "texte": "zolya_core, zolya_api_client, zolya_design (partagés entre les apps)"
+    "texte": "zolya_core, zolya_api_client, zolya_design : partagés entre les applications"
   },
   {
     "icone": "uil-server",
     "libelle": "backend",
-    "texte": "NestJS, Prisma, PostgreSQL, BullMQ / Redis"
+    "texte": "API NestJS sur Railway, Prisma, PostgreSQL sur Neon, BullMQ et Redis pour les tâches différées"
+  },
+  {
+    "icone": "uil-cloud",
+    "libelle": "Cloudflare",
+    "texte": "Site Marketplace sur Workers, médias et tuiles de carte sur R2"
+  },
+  {
+    "icone": "uil-map",
+    "libelle": "Carte du Livreur",
+    "texte": "Tuiles OpenStreetMap, rendu MapLibre, itinéraires calculés par Valhalla"
   }
 ]

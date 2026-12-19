@@ -1,29 +1,41 @@
 {
-  "intro": "Le schéma Prisma compte 52 modèles, 21 enums et 12 migrations. Le point central est le grand livre : chaque mouvement d'argent est une écriture, jamais une mise à jour de solde.",
+  "intro": "Le schéma Prisma compte 62 modèles, 29 énumérations et 33 migrations. Le point central est le grand livre : chaque mouvement d'argent est une écriture, jamais une mise à jour de solde.",
   "entites": [
     {
-      "nom": "User / Profile",
-      "texte": "Comptes, rôles et profils vendeur, acheteur, livreur."
+      "nom": "User",
+      "texte": "Comptes, rôles, ville, consentement aux conditions, préférences de notification et restrictions."
     },
     {
-      "nom": "Listing",
-      "texte": "Annonces : catégorie, taille, état, prix, photos."
+      "nom": "Item",
+      "texte": "Annonces : catégorie, taille, état, prix, photos, boosts, remises et offres de prix."
     },
     {
       "nom": "Order",
-      "texte": "Commande et machine d'états (paiement, collecte, livraison, réception, annulation)."
+      "texte": "Commande et machine d'états (paiement, collecte, livraison, réception, annulation), montants figés."
     },
     {
       "nom": "LedgerEntry",
-      "texte": "Écritures du grand livre à double entrée, immuables."
+      "texte": "Écritures du grand livre à double entrée, immuables, groupées par journal."
     },
     {
-      "nom": "DeliveryOffer",
-      "texte": "Offres envoyées aux livreurs, avec délai et repli."
+      "nom": "DeliveryMission",
+      "texte": "Missions de livraison, tentatives d'offre aux livreurs, codes hachés et preuves."
     },
     {
-      "nom": "Dispute / Payout",
-      "texte": "Litiges ouverts par les parties et retraits des vendeurs."
+      "nom": "City / DeliveryNeighborhood",
+      "texte": "Villes ouvertes ou en attente, et grille de tarifs de livraison par quartier."
+    },
+    {
+      "nom": "Withdrawal",
+      "texte": "Retraits des vendeurs et des livreurs, avec le lot hebdomadaire de validation."
+    },
+    {
+      "nom": "Dispute",
+      "texte": "Litiges, preuves et reprises sur solde après remboursement."
+    },
+    {
+      "nom": "SupportThread",
+      "texte": "Fils de support et messages entre l'utilisateur et l'équipe."
     }
   ]
 }

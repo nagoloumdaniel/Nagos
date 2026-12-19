@@ -1,8 +1,8 @@
 {
   "titre": "Zolya",
   "categorie": "Mobile",
-  "etiquette": "Flutter · NestJS · dépôt privé",
-  "resume": "Marketplace de vêtements de seconde main entre particuliers au Cameroun, avec paiement Mobile Money sécurisé par séquestre et livraison dédiée.",
+  "etiquette": "Flutter · NestJS · en production · dépôt privé",
+  "resume": "Marketplace de vêtements de seconde main entre particuliers au Cameroun, avec paiement Mobile Money sécurisé par séquestre, livraison au quartier et applications pour acheteurs, vendeurs et livreurs.",
   "role": "Projet personnel de bout en bout : produit, architecture, API, applications mobiles et administration web. Développé en solo, avec l'assistance de Claude.",
   "ordre": 1,
   "monogramme": "Z",
@@ -14,5 +14,5 @@
   ],
   "periode": "Depuis mai 2026",
   "equipe": "Solo, assisté par IA",
-  "deploiement": "En préparation à la publication (pas encore sur les stores)"
+  "deploiement": "En ligne sur https://getzolya.com (Douala et Yaoundé). Applications mobiles pas encore sur les stores."
 }
