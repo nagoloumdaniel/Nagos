@@ -1,6 +1,6 @@
 Zolya est une marketplace de vêtements d'occasion entre particuliers à Douala et Yaoundé. Le problème de départ est simple : un acheteur qui paie d'avance risque de ne rien recevoir, un vendeur qui expédie d'abord risque de ne pas être payé. Je l'ai développée en solo, avec l'assistance de Claude.
 
-**Le séquestre.** L'acheteur paie par Mobile Money via Campay, et l'argent reste bloqué jusqu'à la réception de l'article, confirmée par un code. Sans action sous 48 heures, la commande s'annule automatiquement. Le vendeur n'est payé que si la livraison a bien eu lieu.
+**Le séquestre.** L'acheteur paie par Mobile Money via SasPay, et l'argent reste bloqué jusqu'à la réception de l'article, confirmée par un code. Sans action sous 48 heures, la commande s'annule automatiquement. Le vendeur n'est payé que si la livraison a bien eu lieu.
 
 **Un solde ne se modifie jamais.** Chaque mouvement d'argent est une écriture dans un grand livre à double entrée, immuable. On n'écrit pas « le solde passe à 12 000 », on écrit « 12 000 entrent, 12 000 sortent ». On peut ainsi rejouer l'historique et prouver un solde à n'importe quel moment.
 
