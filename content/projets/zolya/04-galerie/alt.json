@@ -1,10 +1,10 @@
 {
   "01 - Accueil Marketplace.webp": "Accueil de l’application Zolya : recherche, catégories et nouveautés avec de vrais articles et leurs prix en FCFA.",
   "02 - Fiche produit.webp": "Fiche d’un article avec le prix, le bouton Copier le lien, le vendeur et les boutons Faire une offre et Ajouter au panier.",
-  "03 - Choix de la ville.webp": "Étape 3 sur 6 de l’inscription : la liste propose Douala, Yaoundé ou une autre ville.",
-  "04 - Ville bientôt ouverte.webp": "Inscription depuis une ville pas encore ouverte : le message « Nous arrivons bientôt dans votre ville » prévient la personne.",
+  "03 - Choix de la ville.webp": "Étape 3 sur 6 de l’inscription : le menu des villes liste Douala et Yaoundé, puis Bafoussam, Garoua et Bamenda marquées « Bientôt ».",
+  "04 - Livraison indisponible entre villes.webp": "Paiement d’un article situé dans une autre ville : l’option Livraison est grisée, un message l’explique et le Retrait en main propre à Akwa, Douala est choisi, sans frais de livraison.",
   "05 - Consentement.webp": "Dernière étape de l’inscription : case à cocher pour accepter les conditions d’utilisation et la politique de confidentialité.",
-  "06 - Livraison par quartier.webp": "Choix du quartier de livraison à Douala, avec le frais affiché en FCFA pour chaque quartier.",
+  "06 - Retrait en main propre.webp": "Détail d’une commande en retrait en main propre : étapes Payée, À retirer et Remise, adresse et téléphone du vendeur, bouton Ouvrir dans Maps et bouton Afficher mon code, le code restant masqué.",
   "07 - Notifications.webp": "Centre de notifications en thème sombre : commande en route, offre acceptée, parrainage, paiement et code de récupération disponible, avec la pastille Nouveau.",
   "08 - Espace livreur.webp": "Accueil de l’application Livreur pour un dossier en cours d’examen, avec la pastille de notifications sur la cloche.",
   "09 - Admin villes.webp": "Page Villes de l’administration : villes ouvertes ou fermées et comptes en attente d’ouverture.",
