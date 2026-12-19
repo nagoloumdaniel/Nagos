@@ -7,12 +7,22 @@
   {
     "icone": "uil-truck",
     "titre": "Zolya Delivery",
-    "texte": "Application livreur : offres séquentielles, repli automatique, codes de remise, carte et itinéraires, gains et retraits, version web."
+    "texte": "Application livreur : offres séquentielles, repli automatique, onglet Carte avec toutes les courses disponibles, codes de remise, itinéraires, gains et retraits, version web."
   },
   {
     "icone": "uil-map-marker",
     "titre": "Livraison au quartier",
-    "texte": "Grille de tarifs de 1 000 à 3 000 XAF par quartier, modifiable dans l'administration. Villes ouvertes et liste d'attente."
+    "texte": "Grille de tarifs de 1 000 à 3 000 XAF par quartier, modifiable dans l'administration. Si l'article est dans un autre quartier, le tarif le plus élevé des deux s'applique. Livraison dans une même ville pour l'instant. Villes ouvertes et liste d'attente."
+  },
+  {
+    "icone": "uil-user-check",
+    "titre": "Retrait en main propre",
+    "texte": "L'acheteur peut venir chercher l'article lui-même, sans frais de livraison. L'adresse exacte et la carte du vendeur ne s'affichent qu'après le paiement. Le vendeur saisit un code à 6 chiffres donné par l'acheteur pour libérer les fonds. Sans retrait sous 72 h, l'acheteur est remboursé."
+  },
+  {
+    "icone": "uil-shopping-cart",
+    "titre": "Panier par vendeur",
+    "texte": "Un panier ne contient que les articles d'un seul vendeur. Les articles de la ville de l'utilisateur s'affichent en premier."
   },
   {
     "icone": "uil-gift",
