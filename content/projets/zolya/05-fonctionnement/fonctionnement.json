@@ -13,7 +13,11 @@
   },
   {
     "titre": "Livraison au quartier",
-    "texte": "Le tarif de livraison dépend du quartier : 70 quartiers à Yaoundé, 50 à Douala, de 1 000 à 3 000 XAF. Une offre de mission est proposée l'une après l'autre aux livreurs, avec un repli après 20 minutes."
+    "texte": "Le tarif de livraison dépend du quartier du client : 70 quartiers à Yaoundé, 50 à Douala, de 1 000 à 3 000 XAF. Si l'article est dans un autre quartier, le tarif le plus élevé des deux s'applique. La livraison d'une ville à une autre n'est pas encore disponible. Une offre de mission est proposée l'une après l'autre aux livreurs, avec un repli après 20 minutes."
+  },
+  {
+    "titre": "Retrait en main propre",
+    "texte": "L'acheteur choisit de venir chercher l'article. La livraison est à 0 XAF, l'adresse exacte et la carte apparaissent après le paiement, et le vendeur saisit le code à 6 chiffres de l'acheteur (5 essais) pour libérer les fonds. Sans retrait sous 72 h, la commande est annulée et remboursée en totalité."
   },
   {
     "titre": "Codes de remise",
