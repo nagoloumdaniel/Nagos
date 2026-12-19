@@ -8,4 +8,4 @@ Un acheteur qui paie d'avance risque de ne rien recevoir, un vendeur qui expédi
 
 ## Solution
 
-Zolya bloque le paiement en séquestre et ne le libère qu'à la réception, confirmée par un code. Les annonces sont structurées (catégories, tailles, état, photos), la livraison est organisée et suivie par des livreurs partenaires, et un back-office traite litiges, retraits et modération.
+Zolya bloque le paiement en séquestre et ne le libère qu'à la réception, confirmée par un code. Les annonces sont structurées (catégories, tailles, état, photos). La livraison est organisée au quartier, avec une grille de tarifs par ville. Des livreurs partenaires la suivent. Un back-office traite les litiges, les retraits et la modération. Douala et Yaoundé sont ouvertes ; les autres villes s'inscrivent sur liste d'attente.

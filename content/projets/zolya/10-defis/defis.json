@@ -1,22 +1,30 @@
 [
   {
     "titre": "Un argent qui ne se perd jamais",
-    "texte": "Les soldes ne se modifient pas : chaque mouvement est une écriture immuable dans un grand livre à double entrée. On peut ainsi rejouer l'historique et prouver un solde."
+    "texte": "Les soldes ne se modifient pas : chaque mouvement est une écriture immuable dans un grand livre à double entrée. On peut ainsi rejouer l'historique et prouver un solde. Un script de contrôle compare les portefeuilles au grand livre."
   },
   {
     "titre": "Des codes qui ne fuient pas",
-    "texte": "Les codes de collecte et de réception sont hachés et vérifiés côté serveur, pour qu'une base copiée ne permette pas de valider une livraison."
+    "texte": "Les codes de collecte et de réception sont hachés et vérifiés côté serveur. Ils ne passent plus par les notifications : chaque partie les lit à la demande, et un nouveau code remplace le précédent."
   },
   {
     "titre": "Une livraison sans disponibilité garantie",
     "texte": "Les offres sont proposées l'une après l'autre avec un repli après 20 minutes, puis une annulation automatique après 48 h si rien n'avance."
   },
   {
-    "titre": "CI bloquée au niveau du compte",
-    "texte": "GitHub Actions est désactivé sur le compte. La vérification passe par un script local, avec GitLab CI et Codemagic comme solutions de repli."
+    "titre": "Ouvrir le service ville par ville",
+    "texte": "Seules Douala et Yaoundé sont ouvertes. Un utilisateur d'une autre ville crée son compte, qui reste en attente. À l'ouverture de la ville, l'administration active les comptes et chacun reçoit une notification et un e-mail."
   },
   {
-    "titre": "Dette de documentation",
-    "texte": "Plusieurs documents internes ont vieilli par rapport au code (nombre de modèles, guide d'interfaces). Le code et les migrations font foi."
+    "titre": "Des retraits sans virement automatique",
+    "texte": "Les retraits se créent chaque samedi à 18h00 et passent par un lot validé par l'administration. Le versement Mobile Money sortant reste manuel, le temps de choisir un fournisseur."
+  },
+  {
+    "titre": "Migrer en production sans coupure",
+    "texte": "La base est passée de Supabase à Neon et les médias à Cloudflare R2. Au démarrage, l'API relance ses migrations jusqu'à 5 fois, après un incident de verrou sur la base."
+  },
+  {
+    "titre": "CI bloquée au niveau du compte",
+    "texte": "GitHub Actions est désactivé sur le compte. La vérification passe par un script local, avec GitLab CI et Codemagic comme solutions de repli."
   }
 ]

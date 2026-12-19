@@ -1,18 +1,18 @@
 [
   {
-    "valeur": "2",
-    "libelle": "applications Flutter"
+    "valeur": "3",
+    "libelle": "applications : Marketplace, Livreur, administration"
   },
   {
-    "valeur": "52",
+    "valeur": "62",
     "libelle": "modèles Prisma"
   },
   {
-    "valeur": "~143",
-    "libelle": "endpoints REST"
+    "valeur": "218",
+    "libelle": "routes HTTP"
   },
   {
-    "valeur": "480",
-    "libelle": "tests (271 backend, 210 Flutter)"
+    "valeur": "1071",
+    "libelle": "tests backend"
   }
 ]
