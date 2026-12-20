@@ -1,12 +1,12 @@
 {
   "01 - Accueil Marketplace.webp": "Accueil de l’application Zolya : recherche, catégories et nouveautés avec de vrais articles et leurs prix en FCFA.",
-  "02 - Fiche produit.webp": "Fiche d’un article avec le prix, le bouton Copier le lien, le vendeur et les boutons Faire une offre et Ajouter au panier.",
+  "02 - Fiche produit.webp": "Fiche d’un article avec le prix, le bouton Copier le lien, le vendeur et les boutons Faire une offre et Acheter.",
   "03 - Choix de la ville.webp": "Étape 3 sur 6 de l’inscription : le menu des villes liste Douala et Yaoundé, puis Bafoussam, Garoua et Bamenda marquées « Bientôt ».",
-  "04 - Livraison indisponible entre villes.webp": "Paiement d’un article situé dans une autre ville : l’option Livraison est grisée, un message l’explique et le Retrait en main propre à Akwa, Douala est choisi, sans frais de livraison.",
+  "04 - Ville du profil.webp": "Écran Modifier le profil : le champ Ville ouvre la liste des villes, Douala est cochée, Bafoussam, Garoua et Bamenda sont marquées « Bientôt ».",
   "05 - Consentement.webp": "Dernière étape de l’inscription : case à cocher pour accepter les conditions d’utilisation et la politique de confidentialité.",
   "06 - Retrait en main propre.webp": "Détail d’une commande en retrait en main propre : étapes Payée, À retirer et Remise, adresse et téléphone du vendeur, bouton Ouvrir dans Maps et bouton Afficher mon code, le code restant masqué.",
   "07 - Notifications.webp": "Centre de notifications en thème sombre : commande en route, offre acceptée, parrainage, paiement et code de récupération disponible, avec la pastille Nouveau.",
   "08 - Espace livreur.webp": "Accueil de l’application Livreur pour un dossier en cours d’examen, avec la pastille de notifications sur la cloche.",
   "09 - Admin villes.webp": "Page Villes de l’administration : villes ouvertes ou fermées et comptes en attente d’ouverture.",
-  "10 - Admin tarifs de livraison.webp": "Page Tarifs de livraison de l’administration : frais par quartier, avec le réglage desservi ou non desservi."
+  "10 - Admin tarifs de livraison.webp": "Page Tarifs de livraison de l’administration : règle d’application du frais, quatre indicateurs, filtres par ville, état et quartier, puis frais par quartier avec le réglage desservi ou non desservi."
 }
