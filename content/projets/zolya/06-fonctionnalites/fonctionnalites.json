@@ -20,14 +20,9 @@
     "texte": "L'acheteur peut venir chercher l'article lui-même, sans frais de livraison. L'adresse exacte et la carte du vendeur ne s'affichent qu'après le paiement. Le vendeur saisit un code à 6 chiffres donné par l'acheteur pour libérer les fonds. Sans retrait sous 72 h, l'acheteur est remboursé."
   },
   {
-    "icone": "uil-shopping-cart",
-    "titre": "Panier par vendeur",
-    "texte": "Un panier ne contient que les articles d'un seul vendeur. Les articles de la ville de l'utilisateur s'affichent en premier."
-  },
-  {
     "icone": "uil-gift",
     "titre": "Parrainage",
-    "texte": "500 XAF pour le parrain et 500 XAF pour le filleul, avec un lien d'invitation. Liens à copier pour les produits et les vendeurs."
+    "texte": "Le parrain et le filleul gagnent chacun un crédit, utilisable en réduction à l'achat (jusqu'à 500 XAF par commande) et non retirable. Lien d'invitation, liens à copier pour les produits et les vendeurs."
   },
   {
     "icone": "uil-bell",
