@@ -1,0 +1,32 @@
+[
+  {
+    "icone": "uil-eye",
+    "titre": "Aperçu fidèle sans le serveur",
+    "texte": "Le rendu du message se fait dans le navigateur, avec les mêmes règles que le serveur, pour suivre la frappe. Ce que reçoit vraiment le destinataire est toujours rendu par le serveur."
+  },
+  {
+    "icone": "uil-save",
+    "titre": "Un éditeur qui s’enregistre seul",
+    "texte": "Pas de bouton d’enregistrement. Si l’utilisateur continue de taper pendant une sauvegarde, le brouillon reste marqué à enregistrer pour que la pause suivante sauve le reste."
+  },
+  {
+    "icone": "uil-clock-three",
+    "titre": "Dire quand le message part",
+    "texte": "Un décompte indique le prochain envoi. Au plafond du quota, l’interface explique que l’envoi reprend seul. Le lancement programmé refuse les heures hors fenêtre."
+  },
+  {
+    "icone": "uil-moon",
+    "titre": "Thème clair et sombre sans flash",
+    "texte": "Le thème est posé avant le premier affichage par un petit fichier externe, car une page sombre ne doit pas passer par du blanc. Le choix reste sur l’appareil."
+  },
+  {
+    "icone": "uil-mobile-android",
+    "titre": "Utilisable sur mobile",
+    "texte": "Navigation à icônes, cartes empilées et aperçu en version mobile, pour suivre une campagne depuis un téléphone."
+  },
+  {
+    "icone": "uil-exclamation-triangle",
+    "titre": "Des états d’erreur qui guident",
+    "texte": "Squelettes de chargement, états vides avec une action, erreur de serveur injoignable, page 404, et refus affichés sous le champ concerné."
+  }
+]

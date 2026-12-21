@@ -1,14 +1,18 @@
 [
   {
     "valeur": "450",
-    "libelle": "envois max / 24 h glissantes"
+    "libelle": "envois maximum par 24 h glissantes"
   },
   {
     "valeur": "5",
-    "libelle": "pièces jointes max"
+    "libelle": "pièces jointes par campagne"
   },
   {
-    "valeur": "3",
-    "libelle": "niveaux d'idempotence"
+    "valeur": "10",
+    "libelle": "tables PostgreSQL"
+  },
+  {
+    "valeur": "16",
+    "libelle": "migrations versionnées"
   }
 ]

@@ -1,14 +1,34 @@
 [
   {
     "titre": "Jamais deux fois le même message",
-    "texte": "Un contact ne doit jamais recevoir deux fois le même mail, même si le worker s'arrête en plein envoi. Le moteur est idempotent sur trois niveaux : id de job, claim SQL et index unique."
+    "texte": "Un doublon atteint un vrai destinataire et ne se rattrape pas, même après l’arrêt brutal d’un worker. Le moteur protège chaque contact à trois niveaux : identifiant de job unique, prise en charge conditionnelle en SQL et index unique d’un seul envoi par contact. Un contact dont la tentative est comptée mais jamais enregistrée est marqué en échec, résultat inconnu, et n’est jamais renvoyé."
   },
   {
-    "titre": "Respecter les quotas de Google",
-    "texte": "Plafond de 450 envois par 24 h glissantes et pause aléatoire entre deux messages."
+    "titre": "Rester sous la limite de Google",
+    "texte": "Google bloque un compte personnel au-delà de 500 messages sur 24 heures glissantes. L’application plafonne chaque compte à 450. Au plafond, les envois attendent sans changer l’état de la campagne et reprennent seuls quand la fenêtre se libère."
   },
   {
-    "titre": "Envoyer au bon moment",
-    "texte": "Les envois restent dans les heures de bureau, selon le fuseau horaire de la campagne."
+    "titre": "Envoyer au bon moment, à la seconde",
+    "texte": "Le planificateur d’origine tournait toutes les quinze minutes et le premier message partait en retard. Chaque passage renvoie maintenant l’instant où quelque chose devient envoyable, et le suivant est planifié à ce moment, au plus tard quinze minutes plus tard. Un lancement réveille le worker par un canal Redis."
+  },
+  {
+    "titre": "Un worker qui tient dans un quota gratuit",
+    "texte": "Un worker BullMQ inactif interroge Redis en continu et dépasse l’allocation mensuelle d’Upstash. Le worker s’endort donc quand rien n’est dû : mesuré, on passe de 12 commandes par minute à une seule. La contrepartie acceptée est un démarrage au plus tard deux minutes après."
+  },
+  {
+    "titre": "Deux bibliothèques Redis, volontairement",
+    "texte": "Les sessions utilisent node-redis et les files BullMQ utilisent ioredis. Chaque bibliothèque est employée avec le partenaire qu’elle supporte : l’adaptateur node-redis de BullMQ ne devenait jamais prêt face à Upstash, alors qu’ioredis fait tourner un job différé de deux secondes à 2,2 secondes."
+  },
+  {
+    "titre": "Des valeurs de CSV traitées comme hostiles",
+    "texte": "Chaque valeur insérée dans un modèle vient d’un fichier fourni par l’utilisateur. Elle est échappée sans exception côté serveur, et l’aperçu s’affiche dans un cadre isolé sans aucune permission."
+  },
+  {
+    "titre": "Ne jamais divulguer un jeton",
+    "texte": "Les jetons Google sont chiffrés avec AES-256-GCM au repos et ne figurent ni dans un log, ni dans un message d’erreur, ni dans une réponse. Les erreurs envoyées à Sentry sont nettoyées des adresses et des jetons."
+  },
+  {
+    "titre": "Tester un moteur qui envoie de vrais e-mails",
+    "texte": "Les tests d’intégration tournent sur un schéma PostgreSQL jetable créé puis supprimé à chaque exécution. Parcours Playwright : connexion sans Google, Gmail remplacé par un faux, horloge du planificateur fixée à midi."
   }
 ]

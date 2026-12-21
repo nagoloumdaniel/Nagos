@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Connexion avec Google",
+    "texte": "L’utilisateur se connecte avec son compte Google et accepte les conditions d’utilisation. L’application demande une seule autorisation sensible : envoyer des e-mails. Elle ne lit pas la boîte de réception."
+  },
+  {
+    "titre": "Création de la campagne",
+    "texte": "Il nomme la campagne, choisit son type (prospection, relance, marketing, alternance ou autre) et écrit l’objet et le corps du message. Les variables comme le nom du contact ou de l’entreprise acceptent une valeur de repli."
+  },
+  {
+    "titre": "Import des contacts",
+    "texte": "Il importe un fichier CSV, associe les colonnes, puis l’application met de côté les lignes invalides. Il peut aussi ajouter un contact à la main ou reprendre des contacts de son carnet d’adresses."
+  },
+  {
+    "titre": "Pièces jointes et aperçu",
+    "texte": "Il joint jusqu’à cinq fichiers. L’aperçu montre le message tel que le recevra un vrai contact, variables remplacées, en version ordinateur ou mobile. Le brouillon s’enregistre seul."
+  },
+  {
+    "titre": "Lancement",
+    "texte": "Il lance la campagne tout de suite ou à une date programmée, du lundi au samedi de 9 h à 19 h. Il règle seulement le nombre d’e-mails par jour."
+  },
+  {
+    "titre": "Envoi étalé",
+    "texte": "Le planificateur répartit les envois sur la journée, puis sur les jours suivants si besoin. Le worker envoie chaque message par l’API Gmail, avec une pause aléatoire d’environ 30 secondes entre deux messages."
+  },
+  {
+    "titre": "Suivi et relance",
+    "texte": "Le tableau de bord montre le quota utilisé, les prochains envois et les statistiques. L’historique liste chaque message envoyé et permet de créer une relance à partir d’une sélection de contacts."
+  }
+]
