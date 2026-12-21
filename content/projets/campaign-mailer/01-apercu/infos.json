@@ -1,7 +1,7 @@
 {
   "titre": "Campaign Mailer",
   "categorie": "Full-Stack",
-  "etiquette": "Full-Stack · Bêta · Dépôt public",
+  "etiquette": "Full-Stack · Terminé · Dépôt public",
   "resume": "Application web qui envoie des campagnes d’e-mails personnalisés depuis le compte Gmail de chaque utilisateur, étalées sur plusieurs jours.",
   "role": "Conception et développement complets, de la base de données à l’interface.",
   "ordre": 3,
