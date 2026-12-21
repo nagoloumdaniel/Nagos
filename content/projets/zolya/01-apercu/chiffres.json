@@ -4,15 +4,15 @@
     "libelle": "applications : Marketplace, Livreur, administration"
   },
   {
-    "valeur": "62",
+    "valeur": "64",
     "libelle": "modèles Prisma"
   },
   {
-    "valeur": "218",
+    "valeur": "221",
     "libelle": "routes HTTP"
   },
   {
-    "valeur": "1071",
+    "valeur": "1240",
     "libelle": "tests backend"
   }
 ]
