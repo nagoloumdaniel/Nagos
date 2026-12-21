@@ -5,15 +5,29 @@
       "React",
       "TypeScript",
       "Vite",
-      "Tailwind CSS"
+      "Tailwind CSS",
+      "React Router",
+      "Quill"
     ]
   },
   {
     "groupe": "Back",
     "elements": [
+      "Node.js",
       "Express",
+      "TypeScript",
+      "zod",
+      "pino"
+    ]
+  },
+  {
+    "groupe": "Données et files",
+    "elements": [
       "PostgreSQL (Neon)",
-      "BullMQ / Redis"
+      "Redis (Upstash)",
+      "BullMQ",
+      "node-pg-migrate",
+      "Cloudflare R2"
     ]
   },
   {
@@ -21,7 +35,26 @@
     "elements": [
       "API Gmail",
       "Google OAuth",
-      "Playwright"
+      "Passport",
+      "Nodemailer (message MIME)"
+    ]
+  },
+  {
+    "groupe": "Qualité et suivi",
+    "elements": [
+      "Playwright",
+      "Sentry",
+      "ESLint",
+      "Prettier",
+      "Husky",
+      "Alertes Telegram"
+    ]
+  },
+  {
+    "groupe": "Hébergement",
+    "elements": [
+      "Vercel",
+      "Railway"
     ]
   }
 ]

@@ -1,12 +1,15 @@
 {
-  "titre": "CampaignMailer",
+  "titre": "Campaign Mailer",
   "categorie": "Full-Stack",
-  "etiquette": "Projet personnel",
-  "resume": "Application web de campagnes mail : envois depuis son compte Gmail, avec suivi d'envoi et dashboard.",
-  "role": "Projet personnel.",
+  "etiquette": "Full-Stack · Bêta · Dépôt public",
+  "resume": "Application web qui envoie des campagnes d’e-mails personnalisés depuis le compte Gmail de chaque utilisateur, étalées sur plusieurs jours.",
+  "role": "Conception et développement complets, de la base de données à l’interface.",
   "ordre": 3,
+  "monogramme": "CM",
   "langues": [
     "Français"
   ],
-  "deploiement": "Vercel"
+  "periode": "Depuis septembre 2026",
+  "equipe": "Projet personnel",
+  "deploiement": "Vercel (interface) et Railway (API)"
 }

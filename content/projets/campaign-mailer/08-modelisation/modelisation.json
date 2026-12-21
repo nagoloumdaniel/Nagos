@@ -1,0 +1,45 @@
+{
+  "intro": "Le schéma PostgreSQL compte dix tables. Chaque migration est versionnée et fournit son retour arrière. Les contraintes portent les règles : états autorisés, une seule ligne envoyée par contact, plafond de pièces jointes.",
+  "entites": [
+    {
+      "nom": "users",
+      "texte": "Le compte Google, ses jetons chiffrés et l’acceptation des conditions."
+    },
+    {
+      "nom": "campaigns",
+      "texte": "Le message, le type, le rythme, l’état (brouillon, programmée, en cours, en pause, terminée) et la date de lancement programmé."
+    },
+    {
+      "nom": "contacts",
+      "texte": "Les destinataires d’une campagne : une copie des valeurs au moment de l’import, liée à une fiche du carnet."
+    },
+    {
+      "nom": "logs",
+      "texte": "Le journal de chaque envoi. Un index unique garantit une seule ligne « envoyé » par contact."
+    },
+    {
+      "nom": "address_book",
+      "texte": "Le carnet d’adresses : une fiche par adresse et par compte."
+    },
+    {
+      "nom": "campaign_attachments",
+      "texte": "Les pièces jointes d’une campagne, cinq au plus, plafond tenu dans la requête d’insertion."
+    },
+    {
+      "nom": "audit_events",
+      "texte": "Le journal d’audit des actions sensibles du compte."
+    },
+    {
+      "nom": "integration_tokens",
+      "texte": "Les jetons d’intégration. Seul le hachage SHA-256 est conservé."
+    },
+    {
+      "nom": "api_idempotency_keys",
+      "texte": "Les clés d’idempotence de l’API, gardées 24 heures pour qu’une requête rejouée ne crée pas un second brouillon."
+    },
+    {
+      "nom": "sso_codes",
+      "texte": "Les codes à usage unique de la connexion avec MailFind, valables une minute, stockés sous forme hachée."
+    }
+  ]
+}

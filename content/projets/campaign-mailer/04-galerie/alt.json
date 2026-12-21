@@ -1,3 +1,12 @@
 {
-  "01 - Connexion.webp": "Page de connexion de Campaign Mailer, avec connexion Google."
+  "01 - Page de connexion.webp": "Page de connexion de Campaign Mailer avec le bouton Continuer avec Google.",
+  "02 - Tableau de bord.webp": "Tableau de bord : campagnes, e-mails envoyés, quota quotidien et prochains envois.",
+  "03 - Tableau de bord en thème sombre.webp": "Le même tableau de bord en thème sombre.",
+  "04 - Tableau de bord sur mobile.webp": "Tableau de bord affiché sur un écran de téléphone.",
+  "05 - Rédaction du message avec aperçu en direct.webp": "Éditeur de campagne avec objet, corps du message, variables, pièces jointes, contacts et aperçu.",
+  "06 - Import d'un fichier de contacts.webp": "Fenêtre d’import CSV avec association des colonnes et aperçu des lignes.",
+  "07 - Lancement d'une campagne.webp": "Fenêtre de lancement : tout de suite ou programmé, avec le récapitulatif et les heures d’envoi.",
+  "08 - Suivi d'une campagne terminée.webp": "Campagne terminée : progression, statistiques, graphique des envois par jour et aperçu.",
+  "09 - Historique des envois.webp": "Historique : campagnes lancées et journal de chaque message envoyé.",
+  "10 - Carnet d'adresses.webp": "Carnet d’adresses : une ligne par contact avec entreprise, date d’ajout et origine."
 }

@@ -1,32 +1,62 @@
 [
   {
     "icone": "uil-google",
-    "titre": "Google OAuth",
-    "texte": "Connexion Google et envoi via l'API Gmail."
+    "titre": "Envoi depuis son propre Gmail",
+    "texte": "Connexion Google, puis envoi par l’API Gmail depuis l’adresse de l’utilisateur. Les jetons d’accès sont chiffrés au repos."
   },
   {
     "icone": "uil-file-import",
-    "titre": "Modèles",
-    "texte": "Import CSV, modèles avec variables et aperçu en direct."
+    "titre": "Import CSV et variables",
+    "texte": "Import avec association des colonnes, rejet des lignes invalides, variables de fusion avec valeur de repli et aperçu en direct."
+  },
+  {
+    "icone": "uil-paperclip",
+    "titre": "Pièces jointes",
+    "texte": "Jusqu’à cinq fichiers par campagne, un PDF ou un document Word de 10 Mo au plus, stockés dans un espace compatible S3."
   },
   {
     "icone": "uil-clock-three",
     "titre": "Cadence maîtrisée",
-    "texte": "Plafond de 450 envois par 24 h glissantes, pause aléatoire entre deux messages, envoi limité aux heures de bureau dans le fuseau de la campagne."
+    "texte": "Plafond de 450 envois par 24 h glissantes, pause d’environ 30 secondes entre deux messages, envoi du lundi au samedi de 9 h à 19 h dans le fuseau de la campagne."
   },
   {
-    "icone": "uil-history",
-    "titre": "Historique",
-    "texte": "Historique des envois, relances, export des données et suppression du compte."
+    "icone": "uil-calendar-alt",
+    "titre": "Lancement programmé",
+    "texte": "Un lancement peut être programmé dans les 90 jours, à l’intérieur des heures d’envoi. Le worker agit à la seconde prévue."
+  },
+  {
+    "icone": "uil-save",
+    "titre": "Enregistrement automatique",
+    "texte": "Le message s’enregistre 1,2 seconde après la dernière frappe et le rythme 0,8 seconde après. Il n’y a pas de bouton d’enregistrement."
   },
   {
     "icone": "uil-chart-line",
-    "titre": "Observabilité",
-    "texte": "Logs structurés, Sentry, endpoints de santé."
+    "titre": "Tableau de bord et quota",
+    "texte": "Quota des 24 dernières heures, prochains envois, statistiques par campagne et conseil pour partager le quota entre plusieurs campagnes."
   },
   {
-    "icone": "uil-check-circle",
-    "titre": "Tests",
-    "texte": "Tests backend et parcours Playwright."
+    "icone": "uil-address-book",
+    "titre": "Carnet d’adresses",
+    "texte": "Une fiche par adresse et par compte, quelle que soit son origine. Modifier une fiche ne change jamais ce qui a déjà été envoyé."
+  },
+  {
+    "icone": "uil-history",
+    "titre": "Historique et relances",
+    "texte": "Tous les messages envoyés, toutes campagnes confondues, avec la création d’une relance à partir d’une sélection."
+  },
+  {
+    "icone": "uil-shield-check",
+    "titre": "Protection des données",
+    "texte": "Export des données en JSON et CSV, suppression du compte, journal d’audit, conditions d’utilisation et mentions légales."
+  },
+  {
+    "icone": "uil-plug",
+    "titre": "API pour MailFind",
+    "texte": "Des jetons d’intégration permettent à MailFind de créer des campagnes en brouillon. Il ne peut rien lancer lui-même."
+  },
+  {
+    "icone": "uil-bell",
+    "titre": "Observabilité et alertes",
+    "texte": "Logs structurés, Sentry, points de santé, et alertes Telegram sur les erreurs, le taux d’échec et la file bloquée."
   }
 ]

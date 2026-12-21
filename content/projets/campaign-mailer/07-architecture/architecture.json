@@ -1,22 +1,37 @@
 [
   {
     "icone": "uil-desktop",
-    "libelle": "Frontend",
-    "texte": "React, TypeScript, Vite, Tailwind CSS"
+    "libelle": "Interface",
+    "texte": "Application React avec TypeScript, Vite et Tailwind CSS, hébergée sur Vercel."
   },
   {
     "icone": "uil-server",
     "libelle": "API",
-    "texte": "Express, PostgreSQL (Neon)"
+    "texte": "Express avec TypeScript. Les routes valident la requête avec zod et délèguent aux services, qui seuls parlent à la base."
   },
   {
     "icone": "uil-processor",
-    "libelle": "Worker",
-    "texte": "Moteur d'envoi BullMQ / Redis"
+    "libelle": "Worker d’envoi",
+    "texte": "Processus séparé de l’API, avec BullMQ sur Redis. Il planifie les envois et s’endort quand rien n’est dû."
+  },
+  {
+    "icone": "uil-database",
+    "libelle": "Base de données",
+    "texte": "PostgreSQL chez Neon, avec une connexion poolée pour l’API et une connexion directe pour les migrations."
   },
   {
     "icone": "uil-envelope",
     "libelle": "Messagerie",
-    "texte": "API Gmail, Google OAuth"
+    "texte": "API Gmail en REST et Google OAuth. Le jeton est renouvelé par un fournisseur unique qui distingue panne passagère et accès révoqué."
+  },
+  {
+    "icone": "uil-cloud-upload",
+    "libelle": "Stockage",
+    "texte": "Cloudflare R2, compatible S3, pour les pièces jointes relues à chaque envoi."
+  },
+  {
+    "icone": "uil-eye",
+    "libelle": "Supervision",
+    "texte": "Logs pino, Sentry, points de santé et alertes Telegram."
   }
 ]
