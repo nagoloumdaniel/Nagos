@@ -190,9 +190,11 @@ html {
   color-scheme: light;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  scrollbar-width: thin;
   --sb-thumb: #B7BCC8; --sb-thumb-hover: #8E95A5; --sb-track: #F0F1F4;
-  scrollbar-color: var(--sb-thumb) var(--sb-track);
+}
+/* Firefox seulement : Chromium et Safari ignorent ::-webkit-scrollbar dès que scrollbar-width est posé */
+@supports not selector(::-webkit-scrollbar) {
+  html { scrollbar-width: thin; scrollbar-color: var(--sb-thumb) var(--sb-track); }
 }
 html:has(> body.dark-theme) {
   color-scheme: dark;
@@ -350,9 +352,9 @@ body .active-link { color: var(--accent-text) !important; }
 ::selection { background: var(--accent); color: var(--on-accent); }
 input, textarea { caret-color: var(--title-color); }
 input::selection, textarea::selection { background: var(--accent); color: var(--on-accent); }
-::-webkit-scrollbar { width:8px; height:8px; }
+::-webkit-scrollbar { width:5px; height:5px; }
 ::-webkit-scrollbar-track { background:var(--sb-track); }
-::-webkit-scrollbar-thumb { background:var(--sb-thumb); border-radius: 999px; border:2px solid var(--sb-track); }
+::-webkit-scrollbar-thumb { background:var(--sb-thumb); border-radius: 999px; }
 ::-webkit-scrollbar-thumb:hover { background:var(--sb-thumb-hover); }
 
 /* ─── BREAKPOINTS ───────────────────────────────────────── */
