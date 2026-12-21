@@ -27,11 +27,16 @@
   {
     "icone": "uil-cloud",
     "libelle": "Cloudflare",
-    "texte": "Site Marketplace sur Workers, médias et tuiles de carte sur R2"
+    "texte": "Site Marketplace sur Workers (un Worker prépare le titre, la photo et les données structurées des annonces), médias et tuiles de carte sur R2"
   },
   {
     "icone": "uil-map",
     "libelle": "Carte du Livreur",
     "texte": "Tuiles OpenStreetMap, rendu MapLibre, itinéraires calculés par Valhalla"
+  },
+  {
+    "icone": "uil-database",
+    "libelle": "Sauvegardes",
+    "texte": "Service planifié Railway : copie chiffrée de la base chaque nuit vers un bucket R2 privé, contrôlée par un déchiffrement et une restauration d'essai"
   }
 ]

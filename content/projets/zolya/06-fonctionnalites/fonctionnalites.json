@@ -12,7 +12,7 @@
   {
     "icone": "uil-map-marker",
     "titre": "Livraison au quartier",
-    "texte": "Grille de tarifs de 1 000 à 3 000 XAF par quartier, modifiable dans l'administration. Si l'article est dans un autre quartier, le tarif le plus élevé des deux s'applique. Livraison dans une même ville pour l'instant. Villes ouvertes et liste d'attente."
+    "texte": "Grille de tarifs de 1 000 à 3 000 XAF par quartier, modifiable dans l'administration. Si l'article est dans un autre quartier, le tarif le plus élevé des deux s'applique. Une commande se passe dans la ville de l'acheteur, que chacun peut modifier sur son profil : un article d'une autre ville se consulte, mais ne se commande pas."
   },
   {
     "icone": "uil-user-check",
@@ -38,6 +38,11 @@
     "icone": "uil-comment-alt-message",
     "titre": "Support intégré",
     "texte": "Fils de discussion entre l'utilisateur et l'équipe, traités depuis l'administration."
+  },
+  {
+    "icone": "uil-share-alt",
+    "titre": "Annonces partageables",
+    "texte": "Un lien d'annonce affiche la photo, le prix et la ville de l'article dans WhatsApp ou Facebook, et chaque annonce publiée figure dans un plan du site pour les moteurs de recherche. Une annonce vendue est retirée de l'index."
   },
   {
     "icone": "uil-file-contract",

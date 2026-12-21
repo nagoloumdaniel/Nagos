@@ -24,6 +24,14 @@
     "texte": "La base est passée de Supabase à Neon et les médias à Cloudflare R2. Au démarrage, l'API relance ses migrations jusqu'à 5 fois, après un incident de verrou sur la base."
   },
   {
+    "titre": "Rendre une application d'une seule page partageable",
+    "texte": "Le site est une application Flutter : pour un robot, toutes les adresses montrent l'accueil. Un Worker Cloudflare répond seulement pour les annonces, lit l'API et injecte titre, photo, prix et données structurées dans la page. La photo passe par une adresse stable, car celle de l'API expire. Si l'API tombe, l'application est servie sans changement."
+  },
+  {
+    "titre": "Sauvegarder sans dépendre de son propre ordinateur",
+    "texte": "Une première tâche planifiée sur le PC échouait dès qu'il était éteint. La sauvegarde tourne maintenant dans un service Railway : dump chiffré, relu après déchiffrement, comparé en taille après l'envoi, avec une alerte Telegram en cas d'échec. Chaque étape a été testée par une vraie restauration."
+  },
+  {
     "titre": "CI bloquée au niveau du compte",
     "texte": "GitHub Actions est désactivé sur le compte. La vérification passe par un script local, avec GitLab CI et Codemagic comme solutions de repli."
   }
