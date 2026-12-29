@@ -12,12 +12,12 @@
   {
     "icone": "uil-database",
     "libelle": "PostgreSQL et Drizzle",
-    "texte": "Base hébergée sur Supabase derrière un pooler. Schéma typé, migrations SQL versionnées, trigger pour la règle qui ne doit jamais être contournée : les documents comptables ne se modifient pas."
+    "texte": "Base PostgreSQL hébergée sur Neon, accédée par un pooler. Schéma typé, migrations SQL versionnées, trigger pour la règle qui ne doit jamais être contournée : les documents comptables ne se modifient pas."
   },
   {
     "icone": "uil-lock",
     "libelle": "Stockage privé",
-    "texte": "Compartiment privé Supabase Storage pour les fichiers payants. Cloudflare R2 héberge l'audio et les pochettes. Aucun lien public, tout passe par un contrôle des droits."
+    "texte": "Cloudflare R2 héberge les fichiers payants dans un compartiment privé, ainsi que l'audio et les pochettes. Aucun lien public : les téléchargements passent par un contrôle des droits et des URL signées de courte durée."
   },
   {
     "icone": "uil-bolt",
@@ -36,7 +36,7 @@
   },
   {
     "icone": "uil-monitor-heart-rate",
-    "libelle": "Suivi et CI",
-    "texte": "Sentry pour les erreurs, tâche planifiée Vercel pour la publication, tests unitaires et E2E lancés par GitHub Actions."
+    "libelle": "Suivi, alertes et CI",
+    "texte": "Sentry pour les erreurs, alertes Telegram sur les erreurs du site, sonde externe Cloudflare Worker toutes les 5 minutes, tâche planifiée Vercel pour la publication, tests unitaires et E2E lancés par GitHub Actions."
   }
 ]

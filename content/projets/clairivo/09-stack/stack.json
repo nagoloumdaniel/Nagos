@@ -1,54 +1,34 @@
 [
   {
     "groupe": "Application",
-    "elements": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Motion"
-    ]
+    "elements": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Motion", "Zod"]
   },
   {
     "groupe": "Données",
-    "elements": [
-      "PostgreSQL",
-      "Drizzle ORM",
-      "Supabase (base et stockage privé)",
-      "Cloudflare R2 (audio et pochettes)"
-    ]
+    "elements": ["PostgreSQL", "Neon", "Drizzle ORM"]
   },
   {
-    "groupe": "Authentification",
-    "elements": [
-      "Better Auth",
-      "Google OAuth",
-      "Double authentification TOTP",
-      "Cloudflare Turnstile"
-    ]
+    "groupe": "Stockage",
+    "elements": ["Cloudflare R2 (fichiers payants, audio et pochettes)"]
+  },
+  {
+    "groupe": "Authentification et sécurité",
+    "elements": ["Better Auth", "Google OAuth", "Double authentification TOTP", "Cloudflare Turnstile", "Argon2"]
   },
   {
     "groupe": "Paiement et documents",
-    "elements": [
-      "Stripe",
-      "pdf-lib",
-      "uqr"
-    ]
+    "elements": ["Stripe", "pdf-lib", "uqr"]
   },
   {
     "groupe": "Services",
-    "elements": [
-      "Resend",
-      "Sentry",
-      "Vercel",
-      "GitHub Actions"
-    ]
+    "elements": ["Resend", "Vercel"]
   },
   {
-    "groupe": "Tests",
-    "elements": [
-      "Vitest",
-      "Playwright"
-    ]
+    "groupe": "Surveillance et alertes",
+    "elements": ["Sentry", "Telegram (bot d'alertes)", "Cloudflare Workers (sonde externe)", "Cloudflare KV"]
+  },
+  {
+    "groupe": "Tests et intégration continue",
+    "elements": ["Vitest", "Playwright", "ESLint", "GitHub Actions"]
   }
 ]

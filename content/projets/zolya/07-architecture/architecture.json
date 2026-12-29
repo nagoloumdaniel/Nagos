@@ -2,12 +2,12 @@
   {
     "icone": "uil-mobile-android-alt",
     "libelle": "apps/marketplace",
-    "texte": "Application Flutter acheteur et vendeur, mobile et web (getzolya.com)"
+    "texte": "Application Flutter acheteur et vendeur, mobile et web (marketplace.getzolya.com)"
   },
   {
     "icone": "uil-truck",
     "libelle": "apps/delivery",
-    "texte": "Application Flutter livreur, mobile et web (livreur.getzolya.com)"
+    "texte": "Application Flutter livreur, mobile et web (delivery.getzolya.com)"
   },
   {
     "icone": "uil-desktop",
