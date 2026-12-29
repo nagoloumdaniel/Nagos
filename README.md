@@ -200,8 +200,8 @@ Variables : `{{name}}`, `{{email}}`, `{{message}}`, `{{date}}` ; Reply To = `{{e
 
 - Métadonnées de base, Open Graph, Twitter Card (`summary_large_image`) et JSON-LD `Person` dans `index.html`.
 - `usePageMeta` met à jour titre, description, canonical et balises OG à chaque changement de page.
-- Pour régénérer `public/og-image.png`, faire une capture 1200×630 d'une page HTML dédiée
-  (ex. Edge/Chrome headless : `--headless=new --window-size=1200,630 --screenshot=…`).
+- Régénérer `public/og-image.png` (photo, nom, adresse) : `node scripts/og-image.mjs`. Il faut Chrome
+  (ou `CHROME=<chemin>`) et un accès réseau pour les polices.
 
 ---
 
