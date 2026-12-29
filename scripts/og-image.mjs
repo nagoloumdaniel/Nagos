@@ -50,7 +50,7 @@ const html = `<!doctype html><meta charset="utf-8">
 <div class="outline"><span class="name">NAGOLOUM</span></div>
 <span class="part" style="right:110px;top:437px">TALLA</span>
 <span style="left:72px;top:548px;font-size:26px;font-weight:500">Développeur Full-Stack + IA</span>
-<span class="mono" style="right:72px;top:538px;padding:12px 20px;background:#F5F5F5;color:#080808;font-weight:500">ALTERNANCE 24 MOIS · DÈS SEPT. 2026</span>`;
+<span class="mono" style="right:72px;top:538px;padding:12px 20px;background:#F5F5F5;color:#080808;font-weight:500">ALTERNANCE 24 MOIS · DISPONIBLE MAINTENANT</span>`;
 
 const chrome = process.env.CHROME ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const tmp = mkdtempSync(join(tmpdir(), 'og-'));
